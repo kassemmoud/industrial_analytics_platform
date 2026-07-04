@@ -1,0 +1,1619 @@
+id_downtime,data,id_maquina,motivo_parada,tempo_parada_min,tipo_parada
+1,2026-01-01,1,Falta material,58,Planejada
+2,2026-01-01,2,Falha elétrica,41,Nao Planejada
+3,2026-01-01,2,Manutenção preventiva,33,Planejada
+4,2026-01-01,3,Limpeza,66,Planejada
+5,2026-01-01,8,Limpeza,61,Planejada
+6,2026-01-01,9,Manutenção preventiva,74,Planejada
+7,2026-01-01,10,Falha elétrica,12,Planejada
+8,2026-01-01,10,Limpeza,42,Nao Planejada
+9,2026-01-01,10,Falha operador,16,Planejada
+10,2026-01-02,1,Manutenção preventiva,86,Nao Planejada
+11,2026-01-02,1,Falha elétrica,34,Planejada
+12,2026-01-02,4,Falha operador,58,Nao Planejada
+13,2026-01-02,4,Falha operador,41,Planejada
+14,2026-01-02,5,Troca ferramenta,42,Planejada
+15,2026-01-02,5,Manutenção preventiva,79,Nao Planejada
+16,2026-01-02,6,Limpeza,65,Nao Planejada
+17,2026-01-02,6,Troca ferramenta,46,Planejada
+18,2026-01-02,8,Limpeza,31,Planejada
+19,2026-01-02,9,Falha elétrica,59,Nao Planejada
+20,2026-01-02,9,Falha operador,65,Planejada
+21,2026-01-02,10,Falha sensor,19,Nao Planejada
+22,2026-01-03,1,Falha elétrica,45,Nao Planejada
+23,2026-01-03,2,Falha operador,29,Planejada
+24,2026-01-03,2,Falha operador,87,Nao Planejada
+25,2026-01-03,3,Manutenção preventiva,40,Planejada
+26,2026-01-03,5,Falha sensor,26,Nao Planejada
+27,2026-01-03,5,Limpeza,82,Planejada
+28,2026-01-03,6,Manutenção preventiva,83,Nao Planejada
+29,2026-01-03,6,Falha operador,28,Nao Planejada
+30,2026-01-03,7,Manutenção preventiva,46,Planejada
+31,2026-01-03,8,Setup,73,Planejada
+32,2026-01-03,10,Falha sensor,31,Nao Planejada
+33,2026-01-04,3,Setup,55,Planejada
+34,2026-01-04,4,Manutenção preventiva,48,Nao Planejada
+35,2026-01-04,4,Falha sensor,33,Nao Planejada
+36,2026-01-04,5,Falha elétrica,51,Planejada
+37,2026-01-04,6,Setup,52,Planejada
+38,2026-01-04,6,Falha sensor,36,Nao Planejada
+39,2026-01-04,7,Limpeza,75,Nao Planejada
+40,2026-01-04,8,Falta material,75,Nao Planejada
+41,2026-01-04,9,Manutenção preventiva,64,Nao Planejada
+42,2026-01-04,10,Falha operador,82,Planejada
+43,2026-01-04,10,Troca ferramenta,56,Planejada
+44,2026-01-05,1,Falha elétrica,37,Planejada
+45,2026-01-05,5,Falta material,46,Nao Planejada
+46,2026-01-05,6,Falha elétrica,25,Planejada
+47,2026-01-05,7,Falha operador,61,Nao Planejada
+48,2026-01-05,8,Falta material,15,Planejada
+49,2026-01-05,8,Falha elétrica,10,Planejada
+50,2026-01-05,9,Falha elétrica,32,Planejada
+51,2026-01-05,9,Manutenção preventiva,78,Nao Planejada
+52,2026-01-06,1,Setup,35,Planejada
+53,2026-01-06,2,Limpeza,63,Planejada
+54,2026-01-06,5,Setup,19,Nao Planejada
+55,2026-01-06,6,Limpeza,15,Planejada
+56,2026-01-06,6,Falha sensor,62,Nao Planejada
+57,2026-01-06,8,Manutenção preventiva,23,Nao Planejada
+58,2026-01-06,9,Troca ferramenta,39,Planejada
+59,2026-01-06,9,Manutenção preventiva,14,Planejada
+60,2026-01-06,10,Manutenção preventiva,50,Nao Planejada
+61,2026-01-06,10,Falta material,54,Nao Planejada
+62,2026-01-07,6,Manutenção preventiva,17,Nao Planejada
+63,2026-01-07,10,Falha sensor,82,Nao Planejada
+64,2026-01-08,1,Falta material,87,Nao Planejada
+65,2026-01-08,1,Falha operador,13,Nao Planejada
+66,2026-01-08,2,Troca ferramenta,76,Planejada
+67,2026-01-08,3,Falta material,18,Planejada
+68,2026-01-08,4,Falha sensor,37,Planejada
+69,2026-01-08,4,Falha elétrica,67,Nao Planejada
+70,2026-01-08,5,Limpeza,60,Nao Planejada
+71,2026-01-08,7,Troca ferramenta,82,Planejada
+72,2026-01-08,8,Falha elétrica,12,Nao Planejada
+73,2026-01-08,8,Falha operador,45,Nao Planejada
+74,2026-01-08,9,Troca ferramenta,69,Planejada
+75,2026-01-08,10,Falta material,48,Nao Planejada
+76,2026-01-09,1,Falha elétrica,10,Nao Planejada
+77,2026-01-09,2,Falha elétrica,16,Planejada
+78,2026-01-09,3,Manutenção preventiva,67,Planejada
+79,2026-01-09,4,Limpeza,48,Planejada
+80,2026-01-09,6,Limpeza,65,Planejada
+81,2026-01-09,6,Falta material,67,Nao Planejada
+82,2026-01-09,6,Limpeza,11,Nao Planejada
+83,2026-01-10,1,Falha operador,77,Nao Planejada
+84,2026-01-10,2,Setup,85,Nao Planejada
+85,2026-01-10,8,Setup,57,Nao Planejada
+86,2026-01-10,9,Manutenção preventiva,57,Planejada
+87,2026-01-10,9,Manutenção preventiva,44,Planejada
+88,2026-01-10,10,Setup,89,Nao Planejada
+89,2026-01-11,1,Falha operador,71,Planejada
+90,2026-01-11,2,Falha operador,76,Nao Planejada
+91,2026-01-11,3,Falta material,16,Nao Planejada
+92,2026-01-11,3,Falta material,14,Nao Planejada
+93,2026-01-11,5,Limpeza,42,Nao Planejada
+94,2026-01-11,5,Falha operador,40,Planejada
+95,2026-01-11,6,Falta material,26,Planejada
+96,2026-01-11,7,Limpeza,43,Nao Planejada
+97,2026-01-11,7,Troca ferramenta,65,Nao Planejada
+98,2026-01-11,8,Manutenção preventiva,30,Nao Planejada
+99,2026-01-11,9,Falha operador,50,Nao Planejada
+100,2026-01-11,10,Falha operador,56,Nao Planejada
+101,2026-01-12,2,Falha sensor,37,Planejada
+102,2026-01-12,3,Falta material,37,Planejada
+103,2026-01-12,3,Falta material,59,Planejada
+104,2026-01-12,4,Falha sensor,65,Nao Planejada
+105,2026-01-12,5,Falta material,54,Planejada
+106,2026-01-12,7,Falha elétrica,13,Planejada
+107,2026-01-12,9,Limpeza,10,Planejada
+108,2026-01-12,10,Limpeza,45,Nao Planejada
+109,2026-01-13,3,Falha elétrica,41,Planejada
+110,2026-01-13,4,Troca ferramenta,35,Nao Planejada
+111,2026-01-13,4,Falta material,77,Nao Planejada
+112,2026-01-13,6,Limpeza,79,Planejada
+113,2026-01-13,7,Falha elétrica,25,Planejada
+114,2026-01-13,8,Falha elétrica,69,Nao Planejada
+115,2026-01-13,10,Limpeza,66,Nao Planejada
+116,2026-01-14,1,Setup,60,Planejada
+117,2026-01-14,1,Setup,11,Nao Planejada
+118,2026-01-14,2,Troca ferramenta,62,Nao Planejada
+119,2026-01-14,4,Falha elétrica,12,Planejada
+120,2026-01-14,4,Falta material,49,Nao Planejada
+121,2026-01-14,5,Setup,82,Nao Planejada
+122,2026-01-14,5,Falha elétrica,56,Nao Planejada
+123,2026-01-14,6,Setup,85,Nao Planejada
+124,2026-01-14,6,Falha operador,41,Nao Planejada
+125,2026-01-14,7,Setup,33,Planejada
+126,2026-01-14,9,Setup,69,Nao Planejada
+127,2026-01-14,10,Falha elétrica,12,Nao Planejada
+128,2026-01-14,10,Troca ferramenta,51,Nao Planejada
+129,2026-01-15,1,Falta material,63,Nao Planejada
+130,2026-01-15,1,Troca ferramenta,32,Planejada
+131,2026-01-15,2,Falha sensor,65,Planejada
+132,2026-01-15,2,Falha operador,85,Nao Planejada
+133,2026-01-15,4,Troca ferramenta,56,Planejada
+134,2026-01-15,4,Troca ferramenta,49,Nao Planejada
+135,2026-01-15,4,Limpeza,31,Nao Planejada
+136,2026-01-15,5,Manutenção preventiva,51,Nao Planejada
+137,2026-01-15,5,Setup,22,Nao Planejada
+138,2026-01-15,6,Limpeza,70,Planejada
+139,2026-01-15,6,Falha sensor,22,Nao Planejada
+140,2026-01-15,6,Troca ferramenta,35,Planejada
+141,2026-01-15,8,Falha sensor,64,Planejada
+142,2026-01-15,8,Limpeza,67,Planejada
+143,2026-01-15,9,Limpeza,30,Nao Planejada
+144,2026-01-15,10,Troca ferramenta,15,Planejada
+145,2026-01-16,2,Falha elétrica,53,Nao Planejada
+146,2026-01-16,2,Falta material,82,Planejada
+147,2026-01-16,3,Falha operador,23,Nao Planejada
+148,2026-01-16,3,Limpeza,74,Planejada
+149,2026-01-16,4,Falha elétrica,45,Nao Planejada
+150,2026-01-16,7,Falha sensor,50,Planejada
+151,2026-01-16,8,Falta material,42,Nao Planejada
+152,2026-01-16,8,Troca ferramenta,45,Planejada
+153,2026-01-16,9,Falha operador,68,Nao Planejada
+154,2026-01-16,9,Setup,77,Nao Planejada
+155,2026-01-16,10,Troca ferramenta,19,Nao Planejada
+156,2026-01-17,2,Falha sensor,76,Planejada
+157,2026-01-17,3,Setup,23,Nao Planejada
+158,2026-01-17,4,Manutenção preventiva,88,Planejada
+159,2026-01-17,5,Falta material,44,Planejada
+160,2026-01-17,5,Falta material,86,Nao Planejada
+161,2026-01-17,7,Falha operador,87,Planejada
+162,2026-01-17,8,Troca ferramenta,71,Nao Planejada
+163,2026-01-17,10,Manutenção preventiva,86,Nao Planejada
+164,2026-01-17,10,Falha operador,80,Planejada
+165,2026-01-18,1,Troca ferramenta,63,Nao Planejada
+166,2026-01-18,3,Troca ferramenta,41,Nao Planejada
+167,2026-01-18,4,Falha sensor,24,Nao Planejada
+168,2026-01-18,5,Troca ferramenta,55,Nao Planejada
+169,2026-01-18,5,Falha operador,53,Planejada
+170,2026-01-18,7,Setup,30,Nao Planejada
+171,2026-01-18,7,Falha elétrica,17,Planejada
+172,2026-01-18,9,Manutenção preventiva,25,Planejada
+173,2026-01-18,10,Falha operador,89,Planejada
+174,2026-01-18,10,Setup,20,Nao Planejada
+175,2026-01-19,1,Falta material,86,Planejada
+176,2026-01-19,2,Falha operador,34,Planejada
+177,2026-01-19,2,Setup,23,Planejada
+178,2026-01-19,3,Falha elétrica,46,Planejada
+179,2026-01-19,3,Falha elétrica,55,Nao Planejada
+180,2026-01-19,4,Setup,23,Nao Planejada
+181,2026-01-19,5,Limpeza,72,Planejada
+182,2026-01-19,5,Troca ferramenta,11,Planejada
+183,2026-01-19,5,Falha sensor,38,Planejada
+184,2026-01-19,7,Falta material,66,Nao Planejada
+185,2026-01-19,7,Limpeza,57,Planejada
+186,2026-01-19,9,Manutenção preventiva,80,Nao Planejada
+187,2026-01-19,9,Limpeza,60,Nao Planejada
+188,2026-01-19,10,Falha operador,55,Nao Planejada
+189,2026-01-20,1,Falha elétrica,61,Planejada
+190,2026-01-20,1,Falha elétrica,33,Nao Planejada
+191,2026-01-20,4,Limpeza,78,Planejada
+192,2026-01-20,4,Falta material,56,Nao Planejada
+193,2026-01-20,5,Falha sensor,40,Nao Planejada
+194,2026-01-20,6,Limpeza,19,Planejada
+195,2026-01-20,7,Falta material,85,Planejada
+196,2026-01-20,7,Falta material,39,Nao Planejada
+197,2026-01-20,8,Limpeza,54,Planejada
+198,2026-01-21,1,Falha elétrica,31,Planejada
+199,2026-01-21,3,Troca ferramenta,76,Nao Planejada
+200,2026-01-21,3,Falta material,38,Planejada
+201,2026-01-21,4,Limpeza,49,Planejada
+202,2026-01-21,5,Falta material,74,Planejada
+203,2026-01-21,6,Setup,49,Planejada
+204,2026-01-21,7,Falha elétrica,76,Planejada
+205,2026-01-21,9,Falha elétrica,19,Nao Planejada
+206,2026-01-21,10,Setup,52,Nao Planejada
+207,2026-01-22,1,Limpeza,42,Nao Planejada
+208,2026-01-22,2,Troca ferramenta,30,Nao Planejada
+209,2026-01-22,2,Falha elétrica,73,Planejada
+210,2026-01-22,3,Limpeza,28,Planejada
+211,2026-01-22,5,Manutenção preventiva,32,Nao Planejada
+212,2026-01-22,5,Falha sensor,42,Planejada
+213,2026-01-22,6,Falta material,30,Planejada
+214,2026-01-22,6,Falha elétrica,52,Planejada
+215,2026-01-22,7,Troca ferramenta,27,Nao Planejada
+216,2026-01-22,8,Falha operador,31,Nao Planejada
+217,2026-01-22,8,Falha elétrica,16,Nao Planejada
+218,2026-01-22,9,Setup,13,Nao Planejada
+219,2026-01-22,9,Falta material,84,Nao Planejada
+220,2026-01-22,10,Falta material,45,Planejada
+221,2026-01-23,1,Troca ferramenta,20,Planejada
+222,2026-01-23,1,Manutenção preventiva,23,Nao Planejada
+223,2026-01-23,2,Falha elétrica,29,Nao Planejada
+224,2026-01-23,3,Falha sensor,81,Planejada
+225,2026-01-23,4,Falha sensor,45,Nao Planejada
+226,2026-01-23,4,Falha operador,39,Planejada
+227,2026-01-23,5,Falha operador,42,Planejada
+228,2026-01-23,7,Falha sensor,78,Nao Planejada
+229,2026-01-23,9,Limpeza,18,Nao Planejada
+230,2026-01-24,1,Limpeza,19,Nao Planejada
+231,2026-01-24,1,Falta material,80,Planejada
+232,2026-01-24,3,Setup,59,Nao Planejada
+233,2026-01-24,3,Falha sensor,67,Nao Planejada
+234,2026-01-24,4,Falha sensor,65,Planejada
+235,2026-01-24,6,Troca ferramenta,24,Planejada
+236,2026-01-24,6,Falta material,20,Nao Planejada
+237,2026-01-24,6,Falha operador,58,Nao Planejada
+238,2026-01-24,8,Falha sensor,64,Nao Planejada
+239,2026-01-24,8,Troca ferramenta,72,Nao Planejada
+240,2026-01-25,1,Falha elétrica,56,Planejada
+241,2026-01-25,2,Limpeza,68,Planejada
+242,2026-01-25,2,Limpeza,70,Planejada
+243,2026-01-25,5,Falha sensor,56,Nao Planejada
+244,2026-01-25,7,Limpeza,69,Planejada
+245,2026-01-25,7,Falha elétrica,21,Planejada
+246,2026-01-25,8,Troca ferramenta,67,Planejada
+247,2026-01-25,10,Limpeza,44,Planejada
+248,2026-01-26,1,Falha elétrica,80,Nao Planejada
+249,2026-01-26,1,Setup,74,Nao Planejada
+250,2026-01-26,2,Falta material,55,Planejada
+251,2026-01-26,4,Falha operador,31,Planejada
+252,2026-01-26,4,Falha sensor,64,Nao Planejada
+253,2026-01-26,6,Setup,29,Nao Planejada
+254,2026-01-26,7,Falta material,25,Nao Planejada
+255,2026-01-26,8,Manutenção preventiva,84,Nao Planejada
+256,2026-01-27,1,Falta material,46,Planejada
+257,2026-01-27,2,Falha sensor,29,Nao Planejada
+258,2026-01-27,3,Falta material,82,Nao Planejada
+259,2026-01-27,4,Setup,82,Nao Planejada
+260,2026-01-27,6,Falha operador,63,Planejada
+261,2026-01-27,6,Troca ferramenta,15,Planejada
+262,2026-01-27,7,Manutenção preventiva,10,Nao Planejada
+263,2026-01-27,8,Falha operador,72,Nao Planejada
+264,2026-01-27,9,Falha operador,45,Nao Planejada
+265,2026-01-28,1,Troca ferramenta,57,Planejada
+266,2026-01-28,3,Troca ferramenta,61,Planejada
+267,2026-01-28,4,Falha operador,64,Planejada
+268,2026-01-28,4,Falha sensor,25,Planejada
+269,2026-01-28,5,Falha elétrica,27,Planejada
+270,2026-01-28,6,Falha operador,63,Nao Planejada
+271,2026-01-28,7,Falta material,51,Nao Planejada
+272,2026-01-28,8,Limpeza,57,Nao Planejada
+273,2026-01-28,10,Falha operador,16,Planejada
+274,2026-01-29,2,Falha sensor,85,Nao Planejada
+275,2026-01-29,4,Falta material,54,Planejada
+276,2026-01-29,5,Falha sensor,51,Nao Planejada
+277,2026-01-29,6,Falha elétrica,71,Planejada
+278,2026-01-29,7,Manutenção preventiva,77,Nao Planejada
+279,2026-01-29,8,Falta material,84,Nao Planejada
+280,2026-01-29,8,Limpeza,84,Nao Planejada
+281,2026-01-29,8,Setup,40,Planejada
+282,2026-01-29,10,Falha operador,49,Nao Planejada
+283,2026-01-30,1,Falha elétrica,16,Nao Planejada
+284,2026-01-30,1,Falha elétrica,63,Nao Planejada
+285,2026-01-30,5,Troca ferramenta,53,Nao Planejada
+286,2026-01-30,7,Setup,53,Nao Planejada
+287,2026-01-30,7,Troca ferramenta,79,Nao Planejada
+288,2026-01-30,8,Falta material,17,Nao Planejada
+289,2026-01-30,9,Falha operador,57,Planejada
+290,2026-01-30,9,Manutenção preventiva,77,Nao Planejada
+291,2026-01-30,9,Falha elétrica,10,Nao Planejada
+292,2026-01-31,2,Manutenção preventiva,28,Nao Planejada
+293,2026-01-31,4,Troca ferramenta,26,Planejada
+294,2026-01-31,4,Falha sensor,22,Nao Planejada
+295,2026-01-31,4,Falha sensor,40,Nao Planejada
+296,2026-01-31,6,Troca ferramenta,84,Nao Planejada
+297,2026-01-31,7,Limpeza,27,Nao Planejada
+298,2026-01-31,7,Setup,33,Nao Planejada
+299,2026-01-31,9,Troca ferramenta,21,Planejada
+300,2026-01-31,10,Falha sensor,68,Planejada
+301,2026-01-31,10,Falha elétrica,43,Planejada
+302,2026-02-01,2,Troca ferramenta,22,Planejada
+303,2026-02-01,5,Falha operador,79,Nao Planejada
+304,2026-02-01,8,Falta material,66,Nao Planejada
+305,2026-02-01,9,Falha sensor,80,Nao Planejada
+306,2026-02-01,10,Falta material,87,Nao Planejada
+307,2026-02-02,1,Falta material,11,Nao Planejada
+308,2026-02-02,1,Manutenção preventiva,11,Planejada
+309,2026-02-02,6,Falha elétrica,59,Planejada
+310,2026-02-02,7,Setup,69,Planejada
+311,2026-02-02,7,Setup,83,Nao Planejada
+312,2026-02-02,10,Troca ferramenta,79,Planejada
+313,2026-02-03,1,Manutenção preventiva,61,Planejada
+314,2026-02-03,1,Troca ferramenta,31,Nao Planejada
+315,2026-02-03,2,Manutenção preventiva,14,Planejada
+316,2026-02-03,4,Falha sensor,69,Planejada
+317,2026-02-03,5,Manutenção preventiva,86,Nao Planejada
+318,2026-02-03,6,Falta material,26,Nao Planejada
+319,2026-02-03,7,Falha elétrica,55,Nao Planejada
+320,2026-02-03,7,Falta material,52,Planejada
+321,2026-02-03,8,Falha sensor,27,Nao Planejada
+322,2026-02-04,1,Manutenção preventiva,76,Planejada
+323,2026-02-04,1,Falha operador,70,Planejada
+324,2026-02-04,3,Troca ferramenta,44,Planejada
+325,2026-02-04,5,Troca ferramenta,65,Planejada
+326,2026-02-04,7,Setup,72,Planejada
+327,2026-02-04,7,Falha operador,85,Planejada
+328,2026-02-04,8,Limpeza,13,Planejada
+329,2026-02-05,1,Falha sensor,34,Nao Planejada
+330,2026-02-05,1,Limpeza,75,Planejada
+331,2026-02-05,3,Limpeza,39,Nao Planejada
+332,2026-02-05,3,Falha operador,71,Planejada
+333,2026-02-05,4,Falha elétrica,59,Planejada
+334,2026-02-05,5,Setup,11,Nao Planejada
+335,2026-02-05,7,Setup,84,Planejada
+336,2026-02-05,9,Falha operador,18,Planejada
+337,2026-02-05,9,Manutenção preventiva,65,Nao Planejada
+338,2026-02-05,10,Setup,40,Planejada
+339,2026-02-05,10,Troca ferramenta,25,Planejada
+340,2026-02-06,1,Limpeza,31,Nao Planejada
+341,2026-02-06,2,Troca ferramenta,64,Planejada
+342,2026-02-06,3,Limpeza,43,Nao Planejada
+343,2026-02-06,5,Troca ferramenta,37,Nao Planejada
+344,2026-02-06,7,Manutenção preventiva,30,Nao Planejada
+345,2026-02-06,8,Falha elétrica,26,Nao Planejada
+346,2026-02-06,9,Manutenção preventiva,70,Nao Planejada
+347,2026-02-06,10,Falha operador,34,Nao Planejada
+348,2026-02-06,10,Troca ferramenta,34,Nao Planejada
+349,2026-02-07,1,Troca ferramenta,68,Nao Planejada
+350,2026-02-07,1,Falha operador,24,Nao Planejada
+351,2026-02-07,2,Falha sensor,51,Planejada
+352,2026-02-07,3,Falta material,29,Planejada
+353,2026-02-07,4,Troca ferramenta,34,Nao Planejada
+354,2026-02-07,4,Troca ferramenta,32,Nao Planejada
+355,2026-02-07,7,Setup,22,Planejada
+356,2026-02-07,7,Setup,33,Planejada
+357,2026-02-07,8,Setup,47,Planejada
+358,2026-02-07,10,Troca ferramenta,10,Planejada
+359,2026-02-08,1,Setup,20,Planejada
+360,2026-02-08,3,Falha sensor,53,Planejada
+361,2026-02-08,5,Limpeza,73,Nao Planejada
+362,2026-02-08,5,Manutenção preventiva,56,Nao Planejada
+363,2026-02-08,7,Troca ferramenta,14,Planejada
+364,2026-02-08,9,Manutenção preventiva,73,Planejada
+365,2026-02-09,1,Setup,87,Planejada
+366,2026-02-09,1,Setup,18,Planejada
+367,2026-02-09,4,Falha sensor,61,Planejada
+368,2026-02-09,6,Limpeza,17,Nao Planejada
+369,2026-02-09,8,Falha sensor,25,Nao Planejada
+370,2026-02-09,9,Falha sensor,87,Nao Planejada
+371,2026-02-09,10,Falha elétrica,18,Planejada
+372,2026-02-10,1,Falha elétrica,15,Planejada
+373,2026-02-10,1,Limpeza,22,Nao Planejada
+374,2026-02-10,2,Limpeza,85,Planejada
+375,2026-02-10,2,Falha elétrica,36,Nao Planejada
+376,2026-02-10,3,Limpeza,30,Nao Planejada
+377,2026-02-10,4,Manutenção preventiva,69,Planejada
+378,2026-02-10,5,Falta material,35,Nao Planejada
+379,2026-02-10,5,Falta material,38,Nao Planejada
+380,2026-02-10,6,Falha elétrica,21,Nao Planejada
+381,2026-02-11,1,Falha operador,32,Planejada
+382,2026-02-11,2,Troca ferramenta,44,Planejada
+383,2026-02-11,2,Falha operador,34,Planejada
+384,2026-02-11,3,Falha sensor,55,Planejada
+385,2026-02-11,4,Troca ferramenta,48,Nao Planejada
+386,2026-02-11,5,Falha sensor,87,Nao Planejada
+387,2026-02-11,6,Limpeza,88,Planejada
+388,2026-02-11,6,Limpeza,62,Nao Planejada
+389,2026-02-11,7,Falha elétrica,10,Planejada
+390,2026-02-11,9,Limpeza,25,Nao Planejada
+391,2026-02-11,10,Falha elétrica,79,Planejada
+392,2026-02-11,10,Manutenção preventiva,64,Planejada
+393,2026-02-12,1,Falha sensor,31,Nao Planejada
+394,2026-02-12,1,Falha elétrica,64,Nao Planejada
+395,2026-02-12,3,Troca ferramenta,48,Nao Planejada
+396,2026-02-12,4,Falta material,48,Planejada
+397,2026-02-12,4,Falha elétrica,11,Planejada
+398,2026-02-12,5,Falha elétrica,49,Planejada
+399,2026-02-13,1,Falha elétrica,30,Planejada
+400,2026-02-13,1,Falha elétrica,12,Nao Planejada
+401,2026-02-13,2,Falha operador,61,Nao Planejada
+402,2026-02-13,2,Falha operador,78,Nao Planejada
+403,2026-02-13,5,Falta material,88,Planejada
+404,2026-02-13,5,Falha sensor,47,Nao Planejada
+405,2026-02-13,6,Limpeza,16,Nao Planejada
+406,2026-02-13,9,Setup,47,Nao Planejada
+407,2026-02-14,1,Troca ferramenta,75,Nao Planejada
+408,2026-02-14,1,Setup,13,Planejada
+409,2026-02-14,2,Falha sensor,26,Nao Planejada
+410,2026-02-14,3,Troca ferramenta,67,Planejada
+411,2026-02-14,3,Falta material,71,Nao Planejada
+412,2026-02-14,4,Manutenção preventiva,54,Nao Planejada
+413,2026-02-14,5,Manutenção preventiva,87,Nao Planejada
+414,2026-02-14,5,Troca ferramenta,17,Nao Planejada
+415,2026-02-14,5,Troca ferramenta,45,Planejada
+416,2026-02-14,6,Manutenção preventiva,62,Nao Planejada
+417,2026-02-14,7,Falha sensor,74,Planejada
+418,2026-02-14,7,Falha operador,37,Nao Planejada
+419,2026-02-14,8,Falta material,88,Nao Planejada
+420,2026-02-14,10,Falha sensor,60,Planejada
+421,2026-02-15,1,Limpeza,49,Nao Planejada
+422,2026-02-15,3,Falha elétrica,40,Nao Planejada
+423,2026-02-15,3,Falha operador,39,Nao Planejada
+424,2026-02-15,4,Setup,48,Planejada
+425,2026-02-15,6,Limpeza,75,Planejada
+426,2026-02-15,7,Falha sensor,44,Nao Planejada
+427,2026-02-15,7,Setup,89,Planejada
+428,2026-02-15,8,Troca ferramenta,13,Nao Planejada
+429,2026-02-15,9,Falta material,59,Planejada
+430,2026-02-15,10,Falha operador,49,Nao Planejada
+431,2026-02-16,1,Falha sensor,61,Planejada
+432,2026-02-16,2,Limpeza,85,Planejada
+433,2026-02-16,2,Setup,47,Planejada
+434,2026-02-16,3,Manutenção preventiva,31,Nao Planejada
+435,2026-02-16,3,Falha operador,81,Planejada
+436,2026-02-16,6,Falha sensor,55,Nao Planejada
+437,2026-02-16,6,Falha sensor,54,Planejada
+438,2026-02-16,8,Falha sensor,11,Nao Planejada
+439,2026-02-16,9,Falha elétrica,24,Planejada
+440,2026-02-16,9,Limpeza,37,Nao Planejada
+441,2026-02-16,9,Falha sensor,49,Planejada
+442,2026-02-17,2,Falta material,15,Planejada
+443,2026-02-17,2,Limpeza,63,Nao Planejada
+444,2026-02-17,3,Manutenção preventiva,28,Nao Planejada
+445,2026-02-17,4,Falha elétrica,74,Planejada
+446,2026-02-17,5,Falha sensor,79,Nao Planejada
+447,2026-02-17,5,Setup,23,Planejada
+448,2026-02-17,7,Limpeza,17,Nao Planejada
+449,2026-02-17,9,Falta material,83,Planejada
+450,2026-02-17,9,Falha sensor,31,Nao Planejada
+451,2026-02-17,9,Falha elétrica,31,Nao Planejada
+452,2026-02-17,10,Manutenção preventiva,14,Planejada
+453,2026-02-18,2,Falha elétrica,76,Planejada
+454,2026-02-18,5,Setup,23,Nao Planejada
+455,2026-02-18,7,Troca ferramenta,68,Nao Planejada
+456,2026-02-18,8,Falha elétrica,42,Planejada
+457,2026-02-18,9,Setup,79,Planejada
+458,2026-02-18,10,Limpeza,64,Planejada
+459,2026-02-19,1,Limpeza,37,Planejada
+460,2026-02-19,3,Setup,41,Planejada
+461,2026-02-19,4,Falta material,40,Nao Planejada
+462,2026-02-19,4,Troca ferramenta,16,Planejada
+463,2026-02-19,5,Manutenção preventiva,78,Nao Planejada
+464,2026-02-19,7,Manutenção preventiva,51,Nao Planejada
+465,2026-02-19,8,Setup,70,Nao Planejada
+466,2026-02-19,9,Falha elétrica,70,Planejada
+467,2026-02-19,9,Limpeza,16,Nao Planejada
+468,2026-02-19,9,Falta material,18,Planejada
+469,2026-02-19,10,Limpeza,41,Nao Planejada
+470,2026-02-19,10,Falha elétrica,26,Planejada
+471,2026-02-20,1,Limpeza,21,Planejada
+472,2026-02-20,1,Falha sensor,54,Planejada
+473,2026-02-20,2,Limpeza,32,Nao Planejada
+474,2026-02-20,3,Falha sensor,12,Planejada
+475,2026-02-20,3,Falha sensor,50,Nao Planejada
+476,2026-02-20,5,Troca ferramenta,49,Nao Planejada
+477,2026-02-20,5,Falha elétrica,57,Planejada
+478,2026-02-20,6,Setup,63,Planejada
+479,2026-02-20,7,Falha operador,60,Nao Planejada
+480,2026-02-20,7,Falta material,47,Nao Planejada
+481,2026-02-20,7,Setup,76,Nao Planejada
+482,2026-02-20,8,Manutenção preventiva,80,Planejada
+483,2026-02-20,9,Setup,19,Planejada
+484,2026-02-20,9,Limpeza,59,Nao Planejada
+485,2026-02-20,9,Falha elétrica,89,Nao Planejada
+486,2026-02-20,10,Troca ferramenta,62,Planejada
+487,2026-02-21,1,Troca ferramenta,26,Planejada
+488,2026-02-21,1,Limpeza,77,Nao Planejada
+489,2026-02-21,4,Manutenção preventiva,67,Nao Planejada
+490,2026-02-21,5,Falha sensor,35,Nao Planejada
+491,2026-02-21,6,Manutenção preventiva,52,Planejada
+492,2026-02-21,6,Falha operador,11,Nao Planejada
+493,2026-02-21,7,Falha sensor,60,Planejada
+494,2026-02-21,8,Manutenção preventiva,59,Planejada
+495,2026-02-22,1,Setup,34,Planejada
+496,2026-02-22,1,Falha operador,15,Planejada
+497,2026-02-22,3,Falha operador,33,Planejada
+498,2026-02-22,3,Troca ferramenta,80,Nao Planejada
+499,2026-02-22,5,Manutenção preventiva,27,Planejada
+500,2026-02-22,7,Falha elétrica,41,Nao Planejada
+501,2026-02-22,9,Falha sensor,29,Planejada
+502,2026-02-22,9,Troca ferramenta,22,Nao Planejada
+503,2026-02-23,1,Limpeza,79,Nao Planejada
+504,2026-02-23,3,Falha operador,52,Planejada
+505,2026-02-23,6,Troca ferramenta,73,Planejada
+506,2026-02-23,7,Falha elétrica,37,Nao Planejada
+507,2026-02-23,8,Setup,74,Nao Planejada
+508,2026-02-23,8,Limpeza,12,Nao Planejada
+509,2026-02-23,9,Limpeza,63,Planejada
+510,2026-02-23,10,Manutenção preventiva,21,Planejada
+511,2026-02-23,10,Setup,30,Nao Planejada
+512,2026-02-24,1,Falha elétrica,30,Nao Planejada
+513,2026-02-24,2,Troca ferramenta,17,Planejada
+514,2026-02-24,5,Falta material,33,Nao Planejada
+515,2026-02-24,5,Falha elétrica,51,Planejada
+516,2026-02-24,6,Falha sensor,85,Planejada
+517,2026-02-24,9,Falha elétrica,59,Nao Planejada
+518,2026-02-24,9,Troca ferramenta,31,Nao Planejada
+519,2026-02-24,10,Falha sensor,13,Nao Planejada
+520,2026-02-25,1,Falta material,80,Planejada
+521,2026-02-25,3,Falha elétrica,10,Nao Planejada
+522,2026-02-25,4,Setup,79,Nao Planejada
+523,2026-02-25,6,Falha sensor,80,Planejada
+524,2026-02-25,7,Falha sensor,14,Planejada
+525,2026-02-25,8,Manutenção preventiva,58,Planejada
+526,2026-02-25,9,Falha elétrica,74,Nao Planejada
+527,2026-02-25,10,Falta material,66,Nao Planejada
+528,2026-02-25,10,Limpeza,38,Planejada
+529,2026-02-26,3,Falha operador,83,Nao Planejada
+530,2026-02-26,3,Troca ferramenta,32,Planejada
+531,2026-02-26,5,Limpeza,53,Nao Planejada
+532,2026-02-26,6,Troca ferramenta,85,Nao Planejada
+533,2026-02-26,6,Falha operador,86,Nao Planejada
+534,2026-02-26,7,Manutenção preventiva,29,Planejada
+535,2026-02-26,10,Falha operador,37,Planejada
+536,2026-02-27,1,Falha elétrica,81,Nao Planejada
+537,2026-02-27,2,Falha sensor,27,Planejada
+538,2026-02-27,4,Limpeza,13,Planejada
+539,2026-02-27,5,Troca ferramenta,35,Nao Planejada
+540,2026-02-27,6,Falha operador,73,Nao Planejada
+541,2026-02-27,6,Falha elétrica,18,Nao Planejada
+542,2026-02-27,7,Setup,24,Planejada
+543,2026-02-27,9,Limpeza,50,Planejada
+544,2026-02-27,10,Setup,43,Planejada
+545,2026-02-28,2,Falha operador,19,Nao Planejada
+546,2026-02-28,2,Troca ferramenta,68,Nao Planejada
+547,2026-02-28,2,Limpeza,49,Planejada
+548,2026-02-28,4,Troca ferramenta,28,Planejada
+549,2026-02-28,5,Falta material,34,Nao Planejada
+550,2026-02-28,6,Limpeza,37,Nao Planejada
+551,2026-02-28,7,Setup,88,Nao Planejada
+552,2026-02-28,8,Manutenção preventiva,61,Nao Planejada
+553,2026-02-28,10,Falha operador,88,Nao Planejada
+554,2026-03-01,4,Falta material,54,Nao Planejada
+555,2026-03-01,5,Troca ferramenta,36,Planejada
+556,2026-03-01,5,Falha elétrica,53,Nao Planejada
+557,2026-03-01,5,Falha elétrica,25,Nao Planejada
+558,2026-03-01,7,Troca ferramenta,57,Planejada
+559,2026-03-01,7,Falha sensor,69,Planejada
+560,2026-03-01,9,Troca ferramenta,85,Nao Planejada
+561,2026-03-01,10,Limpeza,61,Nao Planejada
+562,2026-03-02,1,Setup,52,Planejada
+563,2026-03-02,2,Manutenção preventiva,21,Planejada
+564,2026-03-02,2,Manutenção preventiva,18,Planejada
+565,2026-03-02,3,Falha elétrica,76,Nao Planejada
+566,2026-03-02,4,Falha elétrica,87,Planejada
+567,2026-03-02,5,Falha operador,62,Nao Planejada
+568,2026-03-02,7,Falha sensor,63,Planejada
+569,2026-03-02,8,Setup,36,Nao Planejada
+570,2026-03-02,9,Falha elétrica,52,Planejada
+571,2026-03-02,10,Falha elétrica,67,Nao Planejada
+572,2026-03-03,1,Manutenção preventiva,49,Planejada
+573,2026-03-03,3,Falha elétrica,83,Planejada
+574,2026-03-03,3,Falha elétrica,71,Nao Planejada
+575,2026-03-03,5,Limpeza,50,Nao Planejada
+576,2026-03-03,5,Troca ferramenta,20,Planejada
+577,2026-03-03,6,Setup,27,Planejada
+578,2026-03-03,6,Falha elétrica,16,Nao Planejada
+579,2026-03-03,7,Falha elétrica,22,Planejada
+580,2026-03-03,9,Falta material,15,Nao Planejada
+581,2026-03-03,9,Falha operador,44,Nao Planejada
+582,2026-03-03,10,Falha sensor,78,Nao Planejada
+583,2026-03-04,1,Falha operador,55,Nao Planejada
+584,2026-03-04,1,Limpeza,74,Nao Planejada
+585,2026-03-04,3,Falha sensor,55,Planejada
+586,2026-03-04,4,Troca ferramenta,54,Nao Planejada
+587,2026-03-04,4,Limpeza,53,Nao Planejada
+588,2026-03-04,5,Falha sensor,56,Nao Planejada
+589,2026-03-04,6,Falta material,54,Nao Planejada
+590,2026-03-04,7,Manutenção preventiva,78,Nao Planejada
+591,2026-03-04,9,Falha sensor,22,Planejada
+592,2026-03-04,10,Falha sensor,65,Nao Planejada
+593,2026-03-04,10,Falha sensor,69,Planejada
+594,2026-03-05,1,Manutenção preventiva,18,Nao Planejada
+595,2026-03-05,2,Falha elétrica,89,Nao Planejada
+596,2026-03-05,3,Falha elétrica,34,Nao Planejada
+597,2026-03-05,4,Setup,21,Planejada
+598,2026-03-05,4,Falta material,26,Planejada
+599,2026-03-05,6,Troca ferramenta,73,Nao Planejada
+600,2026-03-05,8,Manutenção preventiva,49,Planejada
+601,2026-03-05,9,Falha operador,84,Planejada
+602,2026-03-05,9,Troca ferramenta,58,Planejada
+603,2026-03-05,10,Limpeza,29,Planejada
+604,2026-03-05,10,Manutenção preventiva,81,Planejada
+605,2026-03-06,1,Falha elétrica,19,Nao Planejada
+606,2026-03-06,2,Falha elétrica,78,Nao Planejada
+607,2026-03-06,3,Limpeza,70,Nao Planejada
+608,2026-03-06,4,Falha sensor,85,Planejada
+609,2026-03-06,5,Falha operador,40,Nao Planejada
+610,2026-03-06,10,Falha sensor,82,Nao Planejada
+611,2026-03-07,2,Limpeza,79,Nao Planejada
+612,2026-03-07,3,Falha sensor,36,Planejada
+613,2026-03-07,5,Falta material,42,Planejada
+614,2026-03-07,6,Troca ferramenta,58,Planejada
+615,2026-03-07,7,Limpeza,84,Planejada
+616,2026-03-07,10,Manutenção preventiva,70,Nao Planejada
+617,2026-03-08,1,Falha operador,35,Planejada
+618,2026-03-08,1,Manutenção preventiva,15,Nao Planejada
+619,2026-03-08,2,Falha elétrica,20,Planejada
+620,2026-03-08,2,Falha elétrica,49,Nao Planejada
+621,2026-03-08,3,Falta material,16,Planejada
+622,2026-03-08,3,Falta material,88,Planejada
+623,2026-03-08,3,Falha sensor,17,Planejada
+624,2026-03-08,4,Setup,82,Nao Planejada
+625,2026-03-08,5,Falha operador,25,Planejada
+626,2026-03-08,5,Falha elétrica,48,Planejada
+627,2026-03-08,7,Falta material,60,Planejada
+628,2026-03-08,9,Troca ferramenta,45,Planejada
+629,2026-03-08,9,Manutenção preventiva,55,Planejada
+630,2026-03-09,1,Troca ferramenta,17,Nao Planejada
+631,2026-03-09,2,Falha elétrica,65,Planejada
+632,2026-03-09,3,Falha elétrica,38,Planejada
+633,2026-03-09,3,Manutenção preventiva,67,Nao Planejada
+634,2026-03-09,4,Falha elétrica,85,Planejada
+635,2026-03-09,5,Falha elétrica,73,Planejada
+636,2026-03-09,6,Manutenção preventiva,60,Nao Planejada
+637,2026-03-09,7,Limpeza,71,Nao Planejada
+638,2026-03-09,7,Limpeza,76,Planejada
+639,2026-03-09,7,Falha elétrica,52,Planejada
+640,2026-03-10,1,Falha sensor,76,Planejada
+641,2026-03-10,1,Falta material,58,Planejada
+642,2026-03-10,2,Setup,35,Planejada
+643,2026-03-10,3,Falha elétrica,58,Nao Planejada
+644,2026-03-10,4,Limpeza,70,Planejada
+645,2026-03-10,6,Falha sensor,77,Planejada
+646,2026-03-10,6,Troca ferramenta,47,Planejada
+647,2026-03-10,6,Falha elétrica,84,Nao Planejada
+648,2026-03-10,7,Troca ferramenta,88,Nao Planejada
+649,2026-03-10,8,Falha operador,25,Nao Planejada
+650,2026-03-10,9,Falha sensor,82,Nao Planejada
+651,2026-03-10,10,Limpeza,63,Planejada
+652,2026-03-11,2,Falha operador,67,Nao Planejada
+653,2026-03-11,3,Falha elétrica,37,Nao Planejada
+654,2026-03-11,5,Setup,53,Planejada
+655,2026-03-11,5,Limpeza,66,Planejada
+656,2026-03-11,6,Falha sensor,48,Nao Planejada
+657,2026-03-11,8,Falha elétrica,67,Nao Planejada
+658,2026-03-12,1,Falha sensor,10,Nao Planejada
+659,2026-03-12,2,Manutenção preventiva,84,Planejada
+660,2026-03-12,3,Setup,69,Nao Planejada
+661,2026-03-12,7,Limpeza,41,Nao Planejada
+662,2026-03-12,8,Troca ferramenta,83,Nao Planejada
+663,2026-03-12,9,Manutenção preventiva,86,Planejada
+664,2026-03-12,9,Falta material,49,Planejada
+665,2026-03-12,10,Falha elétrica,11,Planejada
+666,2026-03-13,3,Falha sensor,70,Planejada
+667,2026-03-13,5,Limpeza,16,Planejada
+668,2026-03-13,6,Troca ferramenta,50,Nao Planejada
+669,2026-03-13,7,Falha sensor,37,Nao Planejada
+670,2026-03-13,8,Troca ferramenta,56,Planejada
+671,2026-03-13,9,Limpeza,29,Planejada
+672,2026-03-14,2,Setup,73,Nao Planejada
+673,2026-03-14,3,Limpeza,47,Planejada
+674,2026-03-14,8,Falha elétrica,18,Planejada
+675,2026-03-14,9,Limpeza,30,Nao Planejada
+676,2026-03-15,1,Falha operador,80,Nao Planejada
+677,2026-03-15,2,Troca ferramenta,77,Planejada
+678,2026-03-15,2,Troca ferramenta,79,Nao Planejada
+679,2026-03-15,2,Falha operador,41,Nao Planejada
+680,2026-03-15,6,Setup,74,Planejada
+681,2026-03-15,6,Falha sensor,88,Nao Planejada
+682,2026-03-15,7,Falha elétrica,20,Planejada
+683,2026-03-15,8,Limpeza,30,Nao Planejada
+684,2026-03-15,10,Setup,11,Planejada
+685,2026-03-16,1,Setup,41,Nao Planejada
+686,2026-03-16,1,Setup,71,Planejada
+687,2026-03-16,3,Falha elétrica,46,Planejada
+688,2026-03-16,4,Manutenção preventiva,59,Planejada
+689,2026-03-16,6,Falha elétrica,84,Planejada
+690,2026-03-16,8,Troca ferramenta,32,Planejada
+691,2026-03-17,1,Limpeza,66,Nao Planejada
+692,2026-03-17,2,Falta material,38,Planejada
+693,2026-03-17,3,Falha elétrica,21,Planejada
+694,2026-03-17,5,Manutenção preventiva,71,Nao Planejada
+695,2026-03-17,6,Falha operador,25,Planejada
+696,2026-03-17,6,Falha elétrica,85,Planejada
+697,2026-03-17,7,Troca ferramenta,58,Planejada
+698,2026-03-17,9,Falta material,73,Nao Planejada
+699,2026-03-17,10,Setup,37,Nao Planejada
+700,2026-03-18,3,Manutenção preventiva,33,Nao Planejada
+701,2026-03-18,3,Falha operador,37,Nao Planejada
+702,2026-03-18,3,Falha sensor,69,Nao Planejada
+703,2026-03-18,5,Limpeza,13,Planejada
+704,2026-03-18,9,Falha sensor,25,Nao Planejada
+705,2026-03-18,9,Falha sensor,68,Nao Planejada
+706,2026-03-18,10,Falha operador,14,Nao Planejada
+707,2026-03-19,2,Manutenção preventiva,84,Nao Planejada
+708,2026-03-19,4,Falha operador,21,Planejada
+709,2026-03-19,5,Falha sensor,24,Nao Planejada
+710,2026-03-19,7,Falta material,71,Nao Planejada
+711,2026-03-19,8,Limpeza,21,Nao Planejada
+712,2026-03-19,9,Falta material,31,Nao Planejada
+713,2026-03-19,9,Limpeza,40,Nao Planejada
+714,2026-03-20,1,Falha sensor,34,Planejada
+715,2026-03-20,3,Setup,40,Planejada
+716,2026-03-20,4,Falha sensor,71,Planejada
+717,2026-03-20,5,Falta material,79,Planejada
+718,2026-03-20,5,Falha sensor,79,Planejada
+719,2026-03-20,8,Troca ferramenta,83,Planejada
+720,2026-03-20,9,Limpeza,67,Nao Planejada
+721,2026-03-20,9,Falha elétrica,48,Nao Planejada
+722,2026-03-20,10,Limpeza,65,Nao Planejada
+723,2026-03-21,2,Falta material,47,Planejada
+724,2026-03-21,2,Falta material,13,Planejada
+725,2026-03-21,3,Manutenção preventiva,82,Nao Planejada
+726,2026-03-21,4,Falha sensor,14,Nao Planejada
+727,2026-03-21,4,Manutenção preventiva,85,Nao Planejada
+728,2026-03-21,5,Falta material,32,Nao Planejada
+729,2026-03-21,6,Falha elétrica,82,Planejada
+730,2026-03-21,7,Troca ferramenta,35,Planejada
+731,2026-03-21,9,Falha sensor,25,Nao Planejada
+732,2026-03-21,10,Falta material,40,Nao Planejada
+733,2026-03-22,1,Falha sensor,78,Planejada
+734,2026-03-22,2,Falha elétrica,42,Nao Planejada
+735,2026-03-22,5,Manutenção preventiva,71,Nao Planejada
+736,2026-03-22,6,Falha sensor,84,Planejada
+737,2026-03-22,7,Falta material,24,Planejada
+738,2026-03-22,8,Limpeza,19,Nao Planejada
+739,2026-03-22,10,Troca ferramenta,73,Planejada
+740,2026-03-23,2,Falha operador,14,Planejada
+741,2026-03-23,2,Falha elétrica,72,Planejada
+742,2026-03-23,4,Setup,47,Nao Planejada
+743,2026-03-23,5,Troca ferramenta,39,Nao Planejada
+744,2026-03-23,6,Troca ferramenta,24,Planejada
+745,2026-03-23,6,Falha operador,10,Nao Planejada
+746,2026-03-23,7,Falha sensor,45,Planejada
+747,2026-03-23,9,Limpeza,47,Planejada
+748,2026-03-23,10,Manutenção preventiva,42,Nao Planejada
+749,2026-03-23,10,Limpeza,24,Planejada
+750,2026-03-24,1,Falta material,75,Nao Planejada
+751,2026-03-24,4,Troca ferramenta,29,Planejada
+752,2026-03-24,5,Falta material,47,Planejada
+753,2026-03-24,6,Manutenção preventiva,35,Nao Planejada
+754,2026-03-24,7,Limpeza,59,Nao Planejada
+755,2026-03-24,10,Falha elétrica,65,Planejada
+756,2026-03-25,4,Limpeza,77,Nao Planejada
+757,2026-03-25,5,Falha operador,30,Nao Planejada
+758,2026-03-25,6,Falha operador,27,Planejada
+759,2026-03-25,7,Manutenção preventiva,15,Nao Planejada
+760,2026-03-25,7,Falta material,21,Nao Planejada
+761,2026-03-25,10,Falta material,57,Planejada
+762,2026-03-26,1,Falha sensor,86,Planejada
+763,2026-03-26,4,Falha sensor,80,Nao Planejada
+764,2026-03-26,9,Setup,39,Nao Planejada
+765,2026-03-26,9,Falha operador,38,Planejada
+766,2026-03-27,1,Falha elétrica,23,Planejada
+767,2026-03-27,3,Limpeza,44,Nao Planejada
+768,2026-03-27,4,Falha sensor,16,Planejada
+769,2026-03-27,4,Manutenção preventiva,59,Nao Planejada
+770,2026-03-27,6,Manutenção preventiva,67,Planejada
+771,2026-03-27,9,Falta material,85,Planejada
+772,2026-03-27,10,Manutenção preventiva,33,Planejada
+773,2026-03-28,1,Falha sensor,57,Planejada
+774,2026-03-28,1,Setup,20,Planejada
+775,2026-03-28,3,Manutenção preventiva,13,Planejada
+776,2026-03-28,4,Falha sensor,57,Planejada
+777,2026-03-28,5,Setup,27,Nao Planejada
+778,2026-03-28,5,Falta material,54,Planejada
+779,2026-03-28,6,Limpeza,76,Nao Planejada
+780,2026-03-28,7,Limpeza,48,Planejada
+781,2026-03-28,8,Falha operador,75,Nao Planejada
+782,2026-03-28,8,Falha elétrica,27,Planejada
+783,2026-03-28,9,Setup,13,Planejada
+784,2026-03-28,10,Falha sensor,18,Planejada
+785,2026-03-28,10,Falha operador,10,Nao Planejada
+786,2026-03-29,1,Falta material,43,Nao Planejada
+787,2026-03-29,3,Limpeza,34,Planejada
+788,2026-03-29,4,Falha sensor,44,Nao Planejada
+789,2026-03-29,4,Falha operador,51,Nao Planejada
+790,2026-03-29,5,Manutenção preventiva,77,Planejada
+791,2026-03-29,5,Falha sensor,84,Nao Planejada
+792,2026-03-29,6,Falha sensor,32,Nao Planejada
+793,2026-03-29,6,Falha elétrica,21,Planejada
+794,2026-03-29,6,Setup,27,Nao Planejada
+795,2026-03-29,7,Falta material,45,Nao Planejada
+796,2026-03-29,9,Manutenção preventiva,13,Planejada
+797,2026-03-29,10,Falha elétrica,76,Nao Planejada
+798,2026-03-30,2,Falha sensor,74,Planejada
+799,2026-03-30,2,Setup,31,Nao Planejada
+800,2026-03-30,4,Falha elétrica,72,Planejada
+801,2026-03-30,6,Limpeza,25,Nao Planejada
+802,2026-03-30,6,Setup,49,Planejada
+803,2026-03-30,6,Setup,60,Planejada
+804,2026-03-30,8,Falta material,74,Nao Planejada
+805,2026-03-30,9,Falta material,79,Nao Planejada
+806,2026-03-30,9,Falta material,32,Planejada
+807,2026-03-31,1,Falha sensor,68,Nao Planejada
+808,2026-03-31,2,Falha sensor,50,Nao Planejada
+809,2026-03-31,2,Falha elétrica,68,Nao Planejada
+810,2026-03-31,3,Falha sensor,85,Planejada
+811,2026-03-31,3,Troca ferramenta,26,Nao Planejada
+812,2026-03-31,5,Limpeza,75,Planejada
+813,2026-03-31,7,Falha sensor,86,Planejada
+814,2026-03-31,7,Falta material,30,Nao Planejada
+815,2026-03-31,8,Setup,57,Nao Planejada
+816,2026-03-31,9,Troca ferramenta,22,Planejada
+817,2026-03-31,9,Troca ferramenta,46,Nao Planejada
+818,2026-03-31,10,Falha elétrica,46,Planejada
+819,2026-03-31,10,Falta material,89,Planejada
+820,2026-04-01,3,Falha elétrica,56,Planejada
+821,2026-04-01,3,Falta material,18,Planejada
+822,2026-04-01,4,Falta material,42,Nao Planejada
+823,2026-04-01,5,Falha elétrica,67,Nao Planejada
+824,2026-04-01,6,Falta material,81,Nao Planejada
+825,2026-04-01,7,Manutenção preventiva,17,Planejada
+826,2026-04-01,7,Falha elétrica,16,Nao Planejada
+827,2026-04-01,7,Falta material,60,Nao Planejada
+828,2026-04-01,8,Falta material,76,Nao Planejada
+829,2026-04-01,8,Troca ferramenta,59,Nao Planejada
+830,2026-04-01,9,Manutenção preventiva,38,Nao Planejada
+831,2026-04-01,9,Troca ferramenta,54,Planejada
+832,2026-04-02,1,Manutenção preventiva,19,Planejada
+833,2026-04-02,3,Falha elétrica,46,Nao Planejada
+834,2026-04-02,4,Setup,55,Planejada
+835,2026-04-02,5,Troca ferramenta,35,Planejada
+836,2026-04-02,5,Troca ferramenta,82,Nao Planejada
+837,2026-04-02,6,Setup,58,Nao Planejada
+838,2026-04-02,6,Falha operador,85,Planejada
+839,2026-04-02,6,Falha operador,36,Nao Planejada
+840,2026-04-02,7,Falta material,75,Planejada
+841,2026-04-02,8,Falha elétrica,72,Nao Planejada
+842,2026-04-02,9,Falta material,68,Nao Planejada
+843,2026-04-03,1,Falha elétrica,33,Nao Planejada
+844,2026-04-03,3,Troca ferramenta,27,Nao Planejada
+845,2026-04-03,3,Falha sensor,73,Planejada
+846,2026-04-03,4,Manutenção preventiva,47,Planejada
+847,2026-04-03,5,Falha elétrica,38,Nao Planejada
+848,2026-04-03,6,Falha elétrica,38,Nao Planejada
+849,2026-04-03,7,Falta material,11,Nao Planejada
+850,2026-04-03,8,Falta material,24,Planejada
+851,2026-04-03,10,Falha sensor,76,Nao Planejada
+852,2026-04-04,2,Falha sensor,46,Planejada
+853,2026-04-04,3,Limpeza,61,Planejada
+854,2026-04-04,4,Troca ferramenta,37,Nao Planejada
+855,2026-04-04,7,Troca ferramenta,32,Nao Planejada
+856,2026-04-04,8,Limpeza,21,Planejada
+857,2026-04-05,1,Falha sensor,30,Planejada
+858,2026-04-05,1,Falha elétrica,63,Nao Planejada
+859,2026-04-05,4,Limpeza,63,Nao Planejada
+860,2026-04-05,5,Manutenção preventiva,67,Planejada
+861,2026-04-05,6,Troca ferramenta,68,Planejada
+862,2026-04-05,8,Limpeza,38,Nao Planejada
+863,2026-04-05,9,Falha sensor,47,Planejada
+864,2026-04-06,1,Troca ferramenta,86,Planejada
+865,2026-04-06,3,Falha sensor,34,Nao Planejada
+866,2026-04-06,5,Manutenção preventiva,69,Nao Planejada
+867,2026-04-06,8,Troca ferramenta,42,Planejada
+868,2026-04-06,9,Falha sensor,33,Planejada
+869,2026-04-06,10,Troca ferramenta,83,Nao Planejada
+870,2026-04-07,1,Limpeza,34,Nao Planejada
+871,2026-04-07,3,Manutenção preventiva,83,Planejada
+872,2026-04-07,4,Troca ferramenta,26,Planejada
+873,2026-04-07,4,Falta material,59,Nao Planejada
+874,2026-04-07,5,Setup,36,Nao Planejada
+875,2026-04-07,5,Falha elétrica,37,Nao Planejada
+876,2026-04-07,6,Falha sensor,40,Nao Planejada
+877,2026-04-07,6,Falha elétrica,23,Planejada
+878,2026-04-07,7,Falta material,16,Planejada
+879,2026-04-07,8,Troca ferramenta,74,Nao Planejada
+880,2026-04-07,10,Falta material,31,Nao Planejada
+881,2026-04-07,10,Troca ferramenta,13,Planejada
+882,2026-04-08,2,Falha elétrica,35,Planejada
+883,2026-04-08,2,Falta material,46,Nao Planejada
+884,2026-04-08,3,Setup,85,Planejada
+885,2026-04-08,4,Troca ferramenta,62,Nao Planejada
+886,2026-04-08,5,Manutenção preventiva,77,Nao Planejada
+887,2026-04-08,5,Falha operador,49,Planejada
+888,2026-04-08,6,Troca ferramenta,75,Nao Planejada
+889,2026-04-08,6,Manutenção preventiva,49,Nao Planejada
+890,2026-04-08,7,Falha operador,27,Planejada
+891,2026-04-08,8,Setup,70,Planejada
+892,2026-04-08,8,Troca ferramenta,11,Planejada
+893,2026-04-08,10,Setup,66,Nao Planejada
+894,2026-04-09,1,Falha operador,64,Planejada
+895,2026-04-09,1,Falha operador,34,Nao Planejada
+896,2026-04-09,3,Limpeza,71,Nao Planejada
+897,2026-04-09,4,Falha operador,87,Planejada
+898,2026-04-09,6,Falha elétrica,77,Nao Planejada
+899,2026-04-09,7,Setup,53,Planejada
+900,2026-04-09,8,Falha elétrica,59,Planejada
+901,2026-04-09,9,Falha sensor,85,Planejada
+902,2026-04-09,9,Falta material,58,Nao Planejada
+903,2026-04-10,1,Falha operador,29,Nao Planejada
+904,2026-04-10,2,Falha operador,59,Planejada
+905,2026-04-10,2,Falha sensor,82,Nao Planejada
+906,2026-04-10,3,Limpeza,15,Planejada
+907,2026-04-10,4,Manutenção preventiva,36,Planejada
+908,2026-04-10,4,Falta material,50,Planejada
+909,2026-04-10,4,Falha elétrica,31,Nao Planejada
+910,2026-04-10,7,Falha operador,62,Nao Planejada
+911,2026-04-11,1,Setup,51,Planejada
+912,2026-04-11,1,Falha operador,57,Planejada
+913,2026-04-11,2,Falta material,54,Planejada
+914,2026-04-11,2,Setup,14,Nao Planejada
+915,2026-04-11,3,Falha operador,21,Nao Planejada
+916,2026-04-11,4,Troca ferramenta,73,Planejada
+917,2026-04-11,4,Manutenção preventiva,64,Nao Planejada
+918,2026-04-11,5,Falta material,38,Nao Planejada
+919,2026-04-11,6,Falha operador,88,Planejada
+920,2026-04-11,7,Troca ferramenta,29,Planejada
+921,2026-04-11,7,Manutenção preventiva,62,Planejada
+922,2026-04-11,9,Falha sensor,62,Planejada
+923,2026-04-11,10,Falha elétrica,69,Nao Planejada
+924,2026-04-12,1,Falha elétrica,87,Nao Planejada
+925,2026-04-12,3,Falha operador,55,Planejada
+926,2026-04-12,3,Falha operador,68,Planejada
+927,2026-04-12,4,Falha operador,39,Planejada
+928,2026-04-12,4,Falha sensor,10,Nao Planejada
+929,2026-04-12,7,Falha elétrica,28,Planejada
+930,2026-04-12,8,Falha elétrica,89,Nao Planejada
+931,2026-04-12,8,Troca ferramenta,30,Planejada
+932,2026-04-12,10,Falha sensor,64,Nao Planejada
+933,2026-04-13,1,Setup,30,Planejada
+934,2026-04-13,5,Troca ferramenta,39,Planejada
+935,2026-04-13,6,Limpeza,29,Nao Planejada
+936,2026-04-13,9,Manutenção preventiva,27,Nao Planejada
+937,2026-04-13,9,Manutenção preventiva,45,Nao Planejada
+938,2026-04-13,10,Falha elétrica,72,Planejada
+939,2026-04-13,10,Manutenção preventiva,54,Nao Planejada
+940,2026-04-14,1,Troca ferramenta,63,Nao Planejada
+941,2026-04-14,2,Falha sensor,51,Nao Planejada
+942,2026-04-14,2,Troca ferramenta,89,Planejada
+943,2026-04-14,2,Falta material,32,Planejada
+944,2026-04-14,3,Setup,49,Planejada
+945,2026-04-14,3,Falha elétrica,11,Nao Planejada
+946,2026-04-14,4,Manutenção preventiva,63,Nao Planejada
+947,2026-04-14,4,Falha sensor,85,Planejada
+948,2026-04-14,4,Troca ferramenta,79,Planejada
+949,2026-04-14,6,Manutenção preventiva,41,Planejada
+950,2026-04-14,8,Limpeza,83,Nao Planejada
+951,2026-04-14,9,Falha elétrica,22,Nao Planejada
+952,2026-04-14,9,Falha elétrica,19,Planejada
+953,2026-04-15,1,Falta material,67,Planejada
+954,2026-04-15,2,Setup,38,Nao Planejada
+955,2026-04-15,3,Troca ferramenta,62,Planejada
+956,2026-04-15,6,Falha elétrica,72,Nao Planejada
+957,2026-04-15,8,Falha operador,21,Nao Planejada
+958,2026-04-15,10,Falha elétrica,53,Nao Planejada
+959,2026-04-16,1,Manutenção preventiva,77,Planejada
+960,2026-04-16,1,Falta material,49,Nao Planejada
+961,2026-04-16,2,Falha operador,22,Nao Planejada
+962,2026-04-16,3,Falta material,39,Nao Planejada
+963,2026-04-16,3,Falha elétrica,10,Planejada
+964,2026-04-16,5,Falha sensor,89,Planejada
+965,2026-04-16,6,Limpeza,74,Planejada
+966,2026-04-16,6,Limpeza,52,Nao Planejada
+967,2026-04-16,7,Setup,56,Nao Planejada
+968,2026-04-16,8,Limpeza,78,Nao Planejada
+969,2026-04-17,1,Falha sensor,31,Nao Planejada
+970,2026-04-17,2,Falha sensor,45,Nao Planejada
+971,2026-04-17,2,Falha sensor,67,Nao Planejada
+972,2026-04-17,4,Falha elétrica,69,Planejada
+973,2026-04-17,5,Falha sensor,33,Planejada
+974,2026-04-17,6,Falha operador,55,Nao Planejada
+975,2026-04-17,9,Falha operador,48,Nao Planejada
+976,2026-04-17,10,Troca ferramenta,39,Nao Planejada
+977,2026-04-18,1,Falha elétrica,33,Nao Planejada
+978,2026-04-18,2,Falha elétrica,60,Nao Planejada
+979,2026-04-18,2,Manutenção preventiva,17,Planejada
+980,2026-04-18,3,Manutenção preventiva,65,Planejada
+981,2026-04-18,4,Troca ferramenta,13,Nao Planejada
+982,2026-04-18,6,Falha operador,72,Planejada
+983,2026-04-18,7,Falha operador,13,Nao Planejada
+984,2026-04-18,7,Falha elétrica,10,Planejada
+985,2026-04-18,8,Troca ferramenta,65,Nao Planejada
+986,2026-04-18,8,Limpeza,74,Planejada
+987,2026-04-18,9,Falha sensor,11,Planejada
+988,2026-04-18,10,Falha elétrica,55,Planejada
+989,2026-04-19,1,Troca ferramenta,28,Planejada
+990,2026-04-19,2,Troca ferramenta,25,Planejada
+991,2026-04-19,5,Troca ferramenta,41,Planejada
+992,2026-04-19,6,Falha sensor,11,Nao Planejada
+993,2026-04-19,6,Falha elétrica,70,Nao Planejada
+994,2026-04-19,7,Falha operador,54,Nao Planejada
+995,2026-04-19,9,Falha operador,70,Planejada
+996,2026-04-19,10,Falha sensor,24,Nao Planejada
+997,2026-04-20,2,Falha elétrica,24,Planejada
+998,2026-04-20,2,Falha sensor,81,Planejada
+999,2026-04-20,3,Falha operador,82,Nao Planejada
+1000,2026-04-20,5,Falha operador,21,Nao Planejada
+1001,2026-04-20,5,Falha sensor,64,Planejada
+1002,2026-04-20,6,Manutenção preventiva,54,Planejada
+1003,2026-04-20,8,Falha elétrica,31,Planejada
+1004,2026-04-20,10,Falha sensor,49,Nao Planejada
+1005,2026-04-21,2,Manutenção preventiva,27,Nao Planejada
+1006,2026-04-21,2,Falha sensor,31,Planejada
+1007,2026-04-21,3,Falha elétrica,37,Planejada
+1008,2026-04-21,3,Limpeza,53,Planejada
+1009,2026-04-21,8,Falha elétrica,20,Planejada
+1010,2026-04-21,8,Falha operador,67,Nao Planejada
+1011,2026-04-21,9,Manutenção preventiva,81,Planejada
+1012,2026-04-22,3,Falha sensor,20,Nao Planejada
+1013,2026-04-22,5,Falha elétrica,74,Planejada
+1014,2026-04-22,5,Falta material,75,Planejada
+1015,2026-04-22,9,Falha operador,48,Planejada
+1016,2026-04-22,10,Troca ferramenta,35,Planejada
+1017,2026-04-23,1,Falha elétrica,84,Planejada
+1018,2026-04-23,2,Falha elétrica,54,Planejada
+1019,2026-04-23,4,Limpeza,62,Nao Planejada
+1020,2026-04-23,5,Limpeza,57,Nao Planejada
+1021,2026-04-23,5,Falha sensor,38,Nao Planejada
+1022,2026-04-23,9,Falha elétrica,74,Planejada
+1023,2026-04-23,10,Troca ferramenta,13,Nao Planejada
+1024,2026-04-24,1,Falha operador,24,Planejada
+1025,2026-04-24,2,Limpeza,20,Nao Planejada
+1026,2026-04-24,2,Troca ferramenta,78,Nao Planejada
+1027,2026-04-24,3,Falta material,29,Planejada
+1028,2026-04-24,4,Troca ferramenta,16,Planejada
+1029,2026-04-24,4,Troca ferramenta,20,Nao Planejada
+1030,2026-04-24,4,Falha sensor,61,Planejada
+1031,2026-04-24,5,Troca ferramenta,55,Nao Planejada
+1032,2026-04-24,6,Setup,30,Planejada
+1033,2026-04-24,7,Falha elétrica,34,Nao Planejada
+1034,2026-04-24,8,Manutenção preventiva,26,Planejada
+1035,2026-04-24,9,Falta material,13,Planejada
+1036,2026-04-24,10,Falha operador,88,Planejada
+1037,2026-04-25,1,Limpeza,35,Nao Planejada
+1038,2026-04-25,5,Falha operador,85,Planejada
+1039,2026-04-25,6,Falha elétrica,43,Planejada
+1040,2026-04-25,8,Falha elétrica,48,Nao Planejada
+1041,2026-04-26,2,Troca ferramenta,41,Planejada
+1042,2026-04-26,2,Falha sensor,17,Nao Planejada
+1043,2026-04-26,3,Troca ferramenta,67,Nao Planejada
+1044,2026-04-26,3,Limpeza,62,Planejada
+1045,2026-04-26,5,Limpeza,18,Nao Planejada
+1046,2026-04-26,8,Manutenção preventiva,64,Nao Planejada
+1047,2026-04-26,9,Limpeza,52,Nao Planejada
+1048,2026-04-26,10,Setup,45,Nao Planejada
+1049,2026-04-26,10,Falha sensor,17,Planejada
+1050,2026-04-27,2,Limpeza,38,Nao Planejada
+1051,2026-04-27,4,Falha elétrica,60,Nao Planejada
+1052,2026-04-27,5,Limpeza,20,Planejada
+1053,2026-04-27,5,Falha sensor,64,Planejada
+1054,2026-04-27,6,Falta material,25,Nao Planejada
+1055,2026-04-27,6,Setup,85,Nao Planejada
+1056,2026-04-27,6,Falha elétrica,61,Nao Planejada
+1057,2026-04-27,7,Troca ferramenta,26,Planejada
+1058,2026-04-27,7,Falha operador,30,Nao Planejada
+1059,2026-04-27,8,Setup,87,Planejada
+1060,2026-04-27,9,Falha operador,87,Planejada
+1061,2026-04-27,10,Falta material,34,Planejada
+1062,2026-04-28,2,Falha operador,80,Nao Planejada
+1063,2026-04-28,2,Falta material,55,Planejada
+1064,2026-04-28,2,Troca ferramenta,31,Nao Planejada
+1065,2026-04-28,4,Falha elétrica,58,Nao Planejada
+1066,2026-04-28,5,Setup,24,Planejada
+1067,2026-04-28,8,Falha elétrica,48,Planejada
+1068,2026-04-28,8,Falha sensor,58,Nao Planejada
+1069,2026-04-28,10,Falta material,72,Planejada
+1070,2026-04-29,1,Manutenção preventiva,25,Planejada
+1071,2026-04-29,2,Manutenção preventiva,47,Nao Planejada
+1072,2026-04-29,3,Limpeza,54,Nao Planejada
+1073,2026-04-29,5,Troca ferramenta,57,Planejada
+1074,2026-04-29,6,Falta material,85,Nao Planejada
+1075,2026-04-29,7,Limpeza,12,Planejada
+1076,2026-04-29,9,Setup,37,Nao Planejada
+1077,2026-04-29,9,Manutenção preventiva,37,Nao Planejada
+1078,2026-04-29,10,Troca ferramenta,11,Planejada
+1079,2026-04-30,1,Limpeza,86,Nao Planejada
+1080,2026-04-30,2,Falha elétrica,36,Planejada
+1081,2026-04-30,2,Falha operador,48,Planejada
+1082,2026-04-30,3,Limpeza,44,Nao Planejada
+1083,2026-04-30,3,Falha operador,31,Planejada
+1084,2026-04-30,5,Falha operador,38,Nao Planejada
+1085,2026-04-30,7,Falta material,86,Nao Planejada
+1086,2026-04-30,7,Limpeza,31,Planejada
+1087,2026-04-30,8,Troca ferramenta,67,Planejada
+1088,2026-04-30,9,Falha sensor,59,Planejada
+1089,2026-04-30,10,Falha operador,44,Nao Planejada
+1090,2026-05-01,1,Falha elétrica,27,Planejada
+1091,2026-05-01,1,Falha elétrica,27,Planejada
+1092,2026-05-01,1,Falha sensor,22,Planejada
+1093,2026-05-01,2,Manutenção preventiva,36,Planejada
+1094,2026-05-01,4,Falha elétrica,18,Nao Planejada
+1095,2026-05-01,4,Falha elétrica,48,Nao Planejada
+1096,2026-05-01,6,Troca ferramenta,45,Nao Planejada
+1097,2026-05-01,6,Setup,39,Nao Planejada
+1098,2026-05-01,7,Falha sensor,10,Planejada
+1099,2026-05-01,9,Limpeza,20,Planejada
+1100,2026-05-01,10,Manutenção preventiva,62,Planejada
+1101,2026-05-02,3,Falha sensor,32,Nao Planejada
+1102,2026-05-02,4,Manutenção preventiva,33,Nao Planejada
+1103,2026-05-02,4,Troca ferramenta,20,Nao Planejada
+1104,2026-05-02,6,Limpeza,43,Nao Planejada
+1105,2026-05-02,7,Falha sensor,77,Nao Planejada
+1106,2026-05-02,8,Troca ferramenta,26,Nao Planejada
+1107,2026-05-02,8,Falta material,89,Planejada
+1108,2026-05-02,9,Falta material,81,Planejada
+1109,2026-05-02,9,Falta material,27,Planejada
+1110,2026-05-03,1,Falha operador,75,Nao Planejada
+1111,2026-05-03,2,Troca ferramenta,21,Planejada
+1112,2026-05-03,4,Falta material,80,Nao Planejada
+1113,2026-05-03,5,Falta material,55,Nao Planejada
+1114,2026-05-03,8,Falha sensor,40,Nao Planejada
+1115,2026-05-04,1,Falha sensor,33,Planejada
+1116,2026-05-04,2,Manutenção preventiva,84,Planejada
+1117,2026-05-04,2,Falha sensor,66,Planejada
+1118,2026-05-04,3,Falta material,11,Nao Planejada
+1119,2026-05-04,6,Manutenção preventiva,83,Planejada
+1120,2026-05-04,7,Setup,43,Planejada
+1121,2026-05-04,8,Falta material,30,Planejada
+1122,2026-05-04,8,Troca ferramenta,30,Nao Planejada
+1123,2026-05-04,10,Falta material,32,Nao Planejada
+1124,2026-05-05,1,Troca ferramenta,23,Nao Planejada
+1125,2026-05-05,2,Falha operador,76,Nao Planejada
+1126,2026-05-05,3,Falha operador,32,Nao Planejada
+1127,2026-05-05,3,Limpeza,63,Nao Planejada
+1128,2026-05-05,4,Falha sensor,77,Planejada
+1129,2026-05-05,5,Falha elétrica,67,Nao Planejada
+1130,2026-05-05,5,Manutenção preventiva,34,Planejada
+1131,2026-05-05,6,Setup,61,Planejada
+1132,2026-05-05,9,Manutenção preventiva,34,Planejada
+1133,2026-05-05,10,Falta material,41,Planejada
+1134,2026-05-05,10,Falha elétrica,10,Planejada
+1135,2026-05-06,1,Falha elétrica,62,Planejada
+1136,2026-05-06,1,Falha elétrica,18,Planejada
+1137,2026-05-06,2,Falha elétrica,63,Planejada
+1138,2026-05-06,3,Falha elétrica,14,Planejada
+1139,2026-05-06,4,Falha elétrica,31,Planejada
+1140,2026-05-06,4,Setup,86,Planejada
+1141,2026-05-06,5,Falha sensor,49,Planejada
+1142,2026-05-06,6,Falha operador,38,Planejada
+1143,2026-05-06,6,Limpeza,76,Planejada
+1144,2026-05-06,7,Troca ferramenta,60,Nao Planejada
+1145,2026-05-06,8,Falha elétrica,79,Planejada
+1146,2026-05-06,8,Limpeza,19,Planejada
+1147,2026-05-06,10,Limpeza,42,Nao Planejada
+1148,2026-05-07,1,Falta material,35,Nao Planejada
+1149,2026-05-07,3,Troca ferramenta,19,Nao Planejada
+1150,2026-05-07,4,Limpeza,72,Planejada
+1151,2026-05-07,6,Falta material,11,Nao Planejada
+1152,2026-05-07,7,Setup,30,Nao Planejada
+1153,2026-05-07,7,Limpeza,79,Planejada
+1154,2026-05-08,1,Manutenção preventiva,45,Nao Planejada
+1155,2026-05-08,3,Limpeza,34,Planejada
+1156,2026-05-08,4,Falha sensor,44,Nao Planejada
+1157,2026-05-08,5,Setup,17,Nao Planejada
+1158,2026-05-08,5,Manutenção preventiva,31,Nao Planejada
+1159,2026-05-08,5,Limpeza,41,Nao Planejada
+1160,2026-05-09,1,Falha elétrica,12,Nao Planejada
+1161,2026-05-09,2,Falha elétrica,54,Nao Planejada
+1162,2026-05-09,4,Falta material,42,Nao Planejada
+1163,2026-05-09,7,Troca ferramenta,43,Nao Planejada
+1164,2026-05-09,9,Falha sensor,23,Nao Planejada
+1165,2026-05-09,10,Manutenção preventiva,54,Nao Planejada
+1166,2026-05-10,1,Troca ferramenta,32,Nao Planejada
+1167,2026-05-10,2,Falta material,28,Planejada
+1168,2026-05-10,3,Setup,70,Planejada
+1169,2026-05-10,5,Troca ferramenta,46,Planejada
+1170,2026-05-10,7,Falha sensor,38,Nao Planejada
+1171,2026-05-10,9,Falta material,80,Planejada
+1172,2026-05-10,10,Limpeza,71,Planejada
+1173,2026-05-10,10,Falha operador,49,Planejada
+1174,2026-05-10,10,Setup,70,Nao Planejada
+1175,2026-05-11,1,Falta material,82,Nao Planejada
+1176,2026-05-11,2,Manutenção preventiva,82,Planejada
+1177,2026-05-11,3,Falta material,61,Planejada
+1178,2026-05-11,6,Manutenção preventiva,53,Planejada
+1179,2026-05-12,2,Manutenção preventiva,39,Nao Planejada
+1180,2026-05-12,2,Falha elétrica,18,Nao Planejada
+1181,2026-05-12,3,Falta material,71,Nao Planejada
+1182,2026-05-12,4,Falha operador,66,Nao Planejada
+1183,2026-05-12,5,Falha operador,87,Nao Planejada
+1184,2026-05-12,5,Setup,57,Planejada
+1185,2026-05-12,6,Setup,78,Planejada
+1186,2026-05-12,7,Troca ferramenta,31,Nao Planejada
+1187,2026-05-12,8,Troca ferramenta,12,Planejada
+1188,2026-05-12,9,Falha sensor,34,Planejada
+1189,2026-05-12,9,Falha operador,74,Planejada
+1190,2026-05-12,10,Manutenção preventiva,83,Planejada
+1191,2026-05-13,1,Falha elétrica,74,Nao Planejada
+1192,2026-05-13,2,Manutenção preventiva,83,Planejada
+1193,2026-05-13,3,Limpeza,57,Planejada
+1194,2026-05-13,4,Manutenção preventiva,62,Planejada
+1195,2026-05-13,4,Falha elétrica,17,Planejada
+1196,2026-05-13,5,Manutenção preventiva,74,Nao Planejada
+1197,2026-05-13,5,Falta material,81,Nao Planejada
+1198,2026-05-13,6,Setup,84,Nao Planejada
+1199,2026-05-13,6,Falta material,85,Planejada
+1200,2026-05-13,7,Setup,84,Planejada
+1201,2026-05-13,7,Limpeza,23,Nao Planejada
+1202,2026-05-13,8,Limpeza,14,Planejada
+1203,2026-05-13,8,Manutenção preventiva,25,Nao Planejada
+1204,2026-05-13,9,Falha operador,53,Nao Planejada
+1205,2026-05-13,10,Limpeza,20,Planejada
+1206,2026-05-13,10,Falha operador,76,Nao Planejada
+1207,2026-05-14,1,Falha operador,88,Planejada
+1208,2026-05-14,2,Falha elétrica,82,Nao Planejada
+1209,2026-05-14,4,Setup,66,Nao Planejada
+1210,2026-05-14,4,Limpeza,86,Planejada
+1211,2026-05-14,5,Setup,72,Nao Planejada
+1212,2026-05-14,6,Setup,77,Nao Planejada
+1213,2026-05-14,7,Limpeza,18,Planejada
+1214,2026-05-14,9,Falha elétrica,70,Planejada
+1215,2026-05-15,1,Setup,40,Planejada
+1216,2026-05-15,2,Falha operador,44,Nao Planejada
+1217,2026-05-15,3,Falta material,33,Nao Planejada
+1218,2026-05-15,5,Setup,22,Nao Planejada
+1219,2026-05-15,7,Troca ferramenta,43,Nao Planejada
+1220,2026-05-15,7,Falha operador,59,Nao Planejada
+1221,2026-05-15,7,Falha sensor,38,Planejada
+1222,2026-05-15,9,Manutenção preventiva,19,Nao Planejada
+1223,2026-05-16,1,Falha elétrica,81,Nao Planejada
+1224,2026-05-16,2,Falha elétrica,81,Planejada
+1225,2026-05-16,2,Manutenção preventiva,33,Nao Planejada
+1226,2026-05-16,2,Manutenção preventiva,49,Planejada
+1227,2026-05-16,3,Manutenção preventiva,31,Nao Planejada
+1228,2026-05-16,6,Manutenção preventiva,16,Nao Planejada
+1229,2026-05-16,7,Limpeza,57,Planejada
+1230,2026-05-16,8,Manutenção preventiva,25,Nao Planejada
+1231,2026-05-16,9,Limpeza,12,Planejada
+1232,2026-05-17,2,Troca ferramenta,40,Planejada
+1233,2026-05-17,3,Falha elétrica,12,Planejada
+1234,2026-05-17,3,Falha operador,82,Nao Planejada
+1235,2026-05-17,5,Troca ferramenta,17,Nao Planejada
+1236,2026-05-17,7,Limpeza,64,Planejada
+1237,2026-05-17,9,Falha operador,50,Planejada
+1238,2026-05-17,10,Troca ferramenta,33,Nao Planejada
+1239,2026-05-17,10,Limpeza,71,Nao Planejada
+1240,2026-05-18,2,Falha elétrica,68,Nao Planejada
+1241,2026-05-18,4,Falha elétrica,13,Planejada
+1242,2026-05-18,5,Falha operador,20,Planejada
+1243,2026-05-18,7,Falta material,25,Planejada
+1244,2026-05-18,7,Falta material,40,Nao Planejada
+1245,2026-05-18,8,Falha sensor,65,Nao Planejada
+1246,2026-05-18,10,Troca ferramenta,88,Nao Planejada
+1247,2026-05-18,10,Limpeza,34,Nao Planejada
+1248,2026-05-19,1,Troca ferramenta,64,Planejada
+1249,2026-05-19,1,Falha sensor,42,Nao Planejada
+1250,2026-05-19,2,Falha operador,28,Planejada
+1251,2026-05-19,3,Falta material,23,Nao Planejada
+1252,2026-05-19,4,Falha sensor,22,Planejada
+1253,2026-05-19,4,Limpeza,49,Nao Planejada
+1254,2026-05-19,6,Troca ferramenta,18,Nao Planejada
+1255,2026-05-19,6,Falha elétrica,16,Planejada
+1256,2026-05-19,8,Manutenção preventiva,56,Planejada
+1257,2026-05-19,9,Troca ferramenta,44,Planejada
+1258,2026-05-20,1,Troca ferramenta,82,Planejada
+1259,2026-05-20,2,Troca ferramenta,78,Planejada
+1260,2026-05-20,4,Falha sensor,33,Nao Planejada
+1261,2026-05-20,5,Falha operador,33,Nao Planejada
+1262,2026-05-20,5,Setup,64,Planejada
+1263,2026-05-20,5,Troca ferramenta,39,Nao Planejada
+1264,2026-05-20,6,Falta material,46,Nao Planejada
+1265,2026-05-20,7,Falha sensor,84,Planejada
+1266,2026-05-20,10,Manutenção preventiva,75,Nao Planejada
+1267,2026-05-21,3,Troca ferramenta,78,Nao Planejada
+1268,2026-05-21,4,Falha elétrica,21,Planejada
+1269,2026-05-21,7,Falha sensor,38,Planejada
+1270,2026-05-21,7,Falha elétrica,62,Planejada
+1271,2026-05-21,8,Falha elétrica,59,Planejada
+1272,2026-05-21,8,Falha sensor,71,Nao Planejada
+1273,2026-05-21,9,Manutenção preventiva,22,Planejada
+1274,2026-05-22,1,Falha elétrica,25,Nao Planejada
+1275,2026-05-22,1,Setup,67,Planejada
+1276,2026-05-22,2,Manutenção preventiva,29,Planejada
+1277,2026-05-22,2,Setup,66,Nao Planejada
+1278,2026-05-22,4,Falha elétrica,51,Planejada
+1279,2026-05-22,4,Setup,21,Nao Planejada
+1280,2026-05-22,5,Manutenção preventiva,15,Nao Planejada
+1281,2026-05-22,8,Manutenção preventiva,16,Nao Planejada
+1282,2026-05-22,9,Falha operador,29,Planejada
+1283,2026-05-22,9,Limpeza,20,Nao Planejada
+1284,2026-05-23,3,Falha operador,66,Nao Planejada
+1285,2026-05-23,4,Manutenção preventiva,65,Planejada
+1286,2026-05-23,5,Falha elétrica,38,Nao Planejada
+1287,2026-05-23,6,Falha operador,82,Nao Planejada
+1288,2026-05-23,8,Falha operador,27,Planejada
+1289,2026-05-23,9,Limpeza,48,Nao Planejada
+1290,2026-05-24,2,Falha sensor,72,Nao Planejada
+1291,2026-05-24,3,Falha elétrica,44,Planejada
+1292,2026-05-24,7,Manutenção preventiva,39,Nao Planejada
+1293,2026-05-24,8,Troca ferramenta,65,Planejada
+1294,2026-05-24,9,Limpeza,19,Nao Planejada
+1295,2026-05-24,10,Setup,64,Nao Planejada
+1296,2026-05-24,10,Falha sensor,22,Planejada
+1297,2026-05-25,1,Troca ferramenta,83,Nao Planejada
+1298,2026-05-25,2,Falha elétrica,35,Nao Planejada
+1299,2026-05-25,2,Troca ferramenta,77,Planejada
+1300,2026-05-25,3,Falha operador,51,Nao Planejada
+1301,2026-05-25,3,Falha operador,14,Nao Planejada
+1302,2026-05-25,4,Falha elétrica,60,Nao Planejada
+1303,2026-05-25,4,Falha sensor,56,Planejada
+1304,2026-05-25,6,Falha operador,56,Planejada
+1305,2026-05-25,7,Falha operador,86,Planejada
+1306,2026-05-25,8,Falta material,65,Nao Planejada
+1307,2026-05-25,8,Falha sensor,59,Planejada
+1308,2026-05-25,9,Falha elétrica,47,Planejada
+1309,2026-05-25,10,Limpeza,49,Nao Planejada
+1310,2026-05-25,10,Limpeza,61,Nao Planejada
+1311,2026-05-26,1,Falha elétrica,62,Planejada
+1312,2026-05-26,3,Limpeza,80,Nao Planejada
+1313,2026-05-26,4,Limpeza,54,Nao Planejada
+1314,2026-05-26,7,Falha sensor,16,Planejada
+1315,2026-05-26,8,Troca ferramenta,37,Planejada
+1316,2026-05-26,9,Falta material,51,Planejada
+1317,2026-05-26,10,Falha elétrica,78,Planejada
+1318,2026-05-27,1,Setup,22,Planejada
+1319,2026-05-27,2,Limpeza,42,Nao Planejada
+1320,2026-05-27,3,Limpeza,50,Nao Planejada
+1321,2026-05-27,3,Falha operador,74,Nao Planejada
+1322,2026-05-27,3,Falha operador,88,Nao Planejada
+1323,2026-05-27,5,Limpeza,33,Planejada
+1324,2026-05-27,7,Troca ferramenta,40,Nao Planejada
+1325,2026-05-27,8,Falha operador,17,Planejada
+1326,2026-05-27,8,Setup,71,Nao Planejada
+1327,2026-05-27,9,Falha elétrica,67,Nao Planejada
+1328,2026-05-27,10,Falha elétrica,36,Nao Planejada
+1329,2026-05-27,10,Falha sensor,50,Planejada
+1330,2026-05-28,2,Falha sensor,54,Nao Planejada
+1331,2026-05-28,2,Manutenção preventiva,43,Planejada
+1332,2026-05-28,3,Falha elétrica,45,Planejada
+1333,2026-05-28,3,Setup,69,Planejada
+1334,2026-05-28,3,Falta material,68,Planejada
+1335,2026-05-28,4,Falha sensor,79,Nao Planejada
+1336,2026-05-28,5,Falha elétrica,27,Nao Planejada
+1337,2026-05-28,6,Limpeza,52,Planejada
+1338,2026-05-28,7,Falha elétrica,42,Nao Planejada
+1339,2026-05-28,8,Falha operador,78,Nao Planejada
+1340,2026-05-28,10,Limpeza,29,Nao Planejada
+1341,2026-05-29,3,Manutenção preventiva,83,Nao Planejada
+1342,2026-05-29,3,Falha sensor,48,Nao Planejada
+1343,2026-05-29,4,Setup,27,Nao Planejada
+1344,2026-05-29,6,Setup,43,Nao Planejada
+1345,2026-05-29,6,Manutenção preventiva,54,Planejada
+1346,2026-05-29,7,Limpeza,41,Nao Planejada
+1347,2026-05-29,8,Falha sensor,49,Planejada
+1348,2026-05-29,8,Troca ferramenta,56,Nao Planejada
+1349,2026-05-29,10,Limpeza,13,Planejada
+1350,2026-05-30,1,Falta material,63,Nao Planejada
+1351,2026-05-30,2,Troca ferramenta,20,Nao Planejada
+1352,2026-05-30,3,Setup,78,Nao Planejada
+1353,2026-05-30,4,Limpeza,23,Nao Planejada
+1354,2026-05-30,5,Setup,25,Planejada
+1355,2026-05-30,6,Falha operador,22,Nao Planejada
+1356,2026-05-30,7,Falta material,63,Planejada
+1357,2026-05-30,8,Falha elétrica,48,Nao Planejada
+1358,2026-05-30,10,Setup,50,Planejada
+1359,2026-05-30,10,Falha elétrica,75,Nao Planejada
+1360,2026-05-30,10,Manutenção preventiva,64,Planejada
+1361,2026-05-31,1,Falta material,60,Planejada
+1362,2026-05-31,2,Troca ferramenta,40,Nao Planejada
+1363,2026-05-31,3,Falha sensor,80,Nao Planejada
+1364,2026-05-31,4,Troca ferramenta,52,Planejada
+1365,2026-05-31,4,Falha elétrica,65,Planejada
+1366,2026-05-31,5,Falha sensor,87,Planejada
+1367,2026-05-31,7,Falha sensor,77,Planejada
+1368,2026-05-31,7,Falha elétrica,70,Planejada
+1369,2026-05-31,8,Falha sensor,28,Nao Planejada
+1370,2026-05-31,8,Manutenção preventiva,79,Nao Planejada
+1371,2026-05-31,10,Troca ferramenta,17,Nao Planejada
+1372,2026-05-31,10,Manutenção preventiva,14,Planejada
+1373,2026-06-01,1,Manutenção preventiva,32,Planejada
+1374,2026-06-01,1,Falta material,35,Planejada
+1375,2026-06-01,2,Falta material,68,Planejada
+1376,2026-06-01,3,Falha sensor,44,Nao Planejada
+1377,2026-06-01,4,Falta material,80,Nao Planejada
+1378,2026-06-01,5,Falta material,11,Planejada
+1379,2026-06-01,6,Falha sensor,74,Nao Planejada
+1380,2026-06-02,1,Manutenção preventiva,18,Nao Planejada
+1381,2026-06-02,2,Troca ferramenta,24,Planejada
+1382,2026-06-02,2,Falta material,77,Nao Planejada
+1383,2026-06-02,4,Limpeza,67,Nao Planejada
+1384,2026-06-02,4,Falha sensor,80,Planejada
+1385,2026-06-02,5,Falha operador,22,Planejada
+1386,2026-06-02,6,Troca ferramenta,81,Nao Planejada
+1387,2026-06-02,8,Falha elétrica,76,Nao Planejada
+1388,2026-06-02,10,Setup,26,Planejada
+1389,2026-06-03,1,Setup,31,Nao Planejada
+1390,2026-06-03,2,Falha elétrica,37,Nao Planejada
+1391,2026-06-03,3,Manutenção preventiva,53,Planejada
+1392,2026-06-03,3,Falha operador,75,Planejada
+1393,2026-06-03,3,Setup,69,Nao Planejada
+1394,2026-06-03,4,Manutenção preventiva,66,Planejada
+1395,2026-06-03,4,Falha operador,79,Planejada
+1396,2026-06-03,6,Falha elétrica,66,Nao Planejada
+1397,2026-06-03,8,Manutenção preventiva,73,Nao Planejada
+1398,2026-06-03,10,Troca ferramenta,66,Nao Planejada
+1399,2026-06-03,10,Falha elétrica,78,Planejada
+1400,2026-06-04,1,Troca ferramenta,39,Planejada
+1401,2026-06-04,2,Troca ferramenta,71,Planejada
+1402,2026-06-04,3,Falta material,41,Planejada
+1403,2026-06-04,3,Falha operador,49,Nao Planejada
+1404,2026-06-04,4,Falha elétrica,29,Nao Planejada
+1405,2026-06-04,4,Falha sensor,23,Planejada
+1406,2026-06-04,5,Falha operador,74,Planejada
+1407,2026-06-04,7,Falha sensor,78,Planejada
+1408,2026-06-04,7,Falta material,48,Planejada
+1409,2026-06-04,7,Troca ferramenta,40,Planejada
+1410,2026-06-04,8,Limpeza,49,Planejada
+1411,2026-06-04,9,Falha sensor,37,Planejada
+1412,2026-06-04,10,Setup,10,Nao Planejada
+1413,2026-06-05,1,Falha elétrica,47,Nao Planejada
+1414,2026-06-05,2,Manutenção preventiva,56,Nao Planejada
+1415,2026-06-05,3,Limpeza,72,Planejada
+1416,2026-06-05,4,Falha sensor,26,Planejada
+1417,2026-06-05,5,Falha elétrica,49,Planejada
+1418,2026-06-05,7,Setup,10,Nao Planejada
+1419,2026-06-05,8,Limpeza,46,Nao Planejada
+1420,2026-06-05,8,Limpeza,44,Planejada
+1421,2026-06-05,9,Falta material,63,Nao Planejada
+1422,2026-06-05,9,Limpeza,20,Planejada
+1423,2026-06-05,10,Setup,39,Planejada
+1424,2026-06-05,10,Falha operador,63,Planejada
+1425,2026-06-06,1,Falha elétrica,20,Nao Planejada
+1426,2026-06-06,1,Falha operador,72,Nao Planejada
+1427,2026-06-06,2,Setup,57,Planejada
+1428,2026-06-06,2,Falha operador,27,Planejada
+1429,2026-06-06,4,Falha elétrica,48,Planejada
+1430,2026-06-06,4,Manutenção preventiva,41,Planejada
+1431,2026-06-06,6,Falha sensor,33,Planejada
+1432,2026-06-06,7,Falha operador,38,Nao Planejada
+1433,2026-06-06,7,Falha elétrica,52,Nao Planejada
+1434,2026-06-06,8,Setup,76,Planejada
+1435,2026-06-07,2,Limpeza,24,Nao Planejada
+1436,2026-06-07,3,Falha sensor,12,Planejada
+1437,2026-06-07,5,Falha elétrica,36,Planejada
+1438,2026-06-07,6,Falta material,48,Planejada
+1439,2026-06-07,7,Falta material,48,Planejada
+1440,2026-06-07,7,Manutenção preventiva,84,Planejada
+1441,2026-06-07,8,Falha operador,54,Nao Planejada
+1442,2026-06-07,9,Limpeza,71,Nao Planejada
+1443,2026-06-07,10,Falta material,89,Planejada
+1444,2026-06-08,1,Limpeza,69,Nao Planejada
+1445,2026-06-08,2,Troca ferramenta,55,Planejada
+1446,2026-06-08,6,Troca ferramenta,87,Planejada
+1447,2026-06-08,7,Falha sensor,47,Planejada
+1448,2026-06-08,8,Manutenção preventiva,60,Planejada
+1449,2026-06-08,8,Limpeza,25,Planejada
+1450,2026-06-08,8,Limpeza,58,Planejada
+1451,2026-06-09,1,Setup,57,Planejada
+1452,2026-06-09,1,Falta material,88,Planejada
+1453,2026-06-09,4,Troca ferramenta,11,Planejada
+1454,2026-06-09,5,Falta material,36,Planejada
+1455,2026-06-09,6,Limpeza,58,Planejada
+1456,2026-06-09,9,Falha elétrica,37,Nao Planejada
+1457,2026-06-09,10,Falha elétrica,61,Nao Planejada
+1458,2026-06-09,10,Falha sensor,32,Planejada
+1459,2026-06-10,2,Falta material,31,Nao Planejada
+1460,2026-06-10,3,Falha elétrica,40,Planejada
+1461,2026-06-10,4,Falha sensor,37,Nao Planejada
+1462,2026-06-10,7,Limpeza,38,Nao Planejada
+1463,2026-06-10,7,Limpeza,15,Nao Planejada
+1464,2026-06-10,7,Falha operador,33,Planejada
+1465,2026-06-10,9,Manutenção preventiva,41,Nao Planejada
+1466,2026-06-10,10,Manutenção preventiva,54,Planejada
+1467,2026-06-11,1,Falha operador,62,Nao Planejada
+1468,2026-06-11,1,Setup,25,Nao Planejada
+1469,2026-06-11,2,Limpeza,77,Planejada
+1470,2026-06-11,3,Setup,56,Planejada
+1471,2026-06-11,4,Limpeza,87,Nao Planejada
+1472,2026-06-11,6,Setup,10,Planejada
+1473,2026-06-11,8,Falta material,53,Nao Planejada
+1474,2026-06-11,8,Falha operador,21,Nao Planejada
+1475,2026-06-11,9,Falta material,13,Planejada
+1476,2026-06-12,1,Troca ferramenta,19,Nao Planejada
+1477,2026-06-12,2,Manutenção preventiva,70,Nao Planejada
+1478,2026-06-12,3,Manutenção preventiva,76,Nao Planejada
+1479,2026-06-12,4,Falha elétrica,74,Nao Planejada
+1480,2026-06-12,4,Limpeza,62,Nao Planejada
+1481,2026-06-12,4,Falha operador,86,Nao Planejada
+1482,2026-06-12,5,Falha operador,48,Planejada
+1483,2026-06-12,6,Manutenção preventiva,18,Planejada
+1484,2026-06-12,7,Manutenção preventiva,77,Planejada
+1485,2026-06-12,7,Manutenção preventiva,56,Nao Planejada
+1486,2026-06-12,7,Setup,28,Nao Planejada
+1487,2026-06-12,10,Falha operador,84,Planejada
+1488,2026-06-12,10,Falha elétrica,80,Nao Planejada
+1489,2026-06-13,1,Setup,81,Nao Planejada
+1490,2026-06-13,2,Falta material,55,Planejada
+1491,2026-06-13,2,Falha elétrica,11,Planejada
+1492,2026-06-13,7,Limpeza,32,Planejada
+1493,2026-06-13,10,Falha sensor,38,Planejada
+1494,2026-06-14,2,Falta material,18,Nao Planejada
+1495,2026-06-14,3,Troca ferramenta,34,Planejada
+1496,2026-06-14,4,Falha sensor,77,Nao Planejada
+1497,2026-06-14,5,Limpeza,37,Nao Planejada
+1498,2026-06-14,6,Manutenção preventiva,43,Planejada
+1499,2026-06-14,7,Falha sensor,21,Nao Planejada
+1500,2026-06-14,8,Falha elétrica,17,Nao Planejada
+1501,2026-06-14,9,Falha sensor,65,Planejada
+1502,2026-06-15,1,Manutenção preventiva,71,Nao Planejada
+1503,2026-06-15,1,Troca ferramenta,69,Planejada
+1504,2026-06-15,1,Troca ferramenta,77,Planejada
+1505,2026-06-15,2,Setup,79,Nao Planejada
+1506,2026-06-15,3,Troca ferramenta,50,Planejada
+1507,2026-06-15,5,Falha sensor,57,Planejada
+1508,2026-06-15,7,Falha operador,51,Nao Planejada
+1509,2026-06-15,9,Falha sensor,26,Nao Planejada
+1510,2026-06-15,9,Setup,22,Planejada
+1511,2026-06-16,1,Falha operador,36,Planejada
+1512,2026-06-16,2,Falha elétrica,29,Nao Planejada
+1513,2026-06-16,3,Troca ferramenta,43,Planejada
+1514,2026-06-16,4,Limpeza,86,Planejada
+1515,2026-06-16,5,Setup,29,Nao Planejada
+1516,2026-06-16,5,Setup,79,Nao Planejada
+1517,2026-06-16,6,Falha elétrica,74,Nao Planejada
+1518,2026-06-16,6,Falha operador,40,Nao Planejada
+1519,2026-06-16,7,Limpeza,57,Nao Planejada
+1520,2026-06-16,7,Troca ferramenta,57,Nao Planejada
+1521,2026-06-16,9,Limpeza,22,Nao Planejada
+1522,2026-06-17,1,Troca ferramenta,64,Planejada
+1523,2026-06-17,4,Falha elétrica,66,Nao Planejada
+1524,2026-06-17,5,Limpeza,12,Planejada
+1525,2026-06-17,7,Setup,83,Nao Planejada
+1526,2026-06-17,7,Setup,48,Planejada
+1527,2026-06-17,8,Falha operador,32,Nao Planejada
+1528,2026-06-17,9,Limpeza,56,Planejada
+1529,2026-06-17,9,Limpeza,39,Planejada
+1530,2026-06-18,1,Falha sensor,51,Planejada
+1531,2026-06-18,2,Limpeza,23,Nao Planejada
+1532,2026-06-18,3,Limpeza,40,Planejada
+1533,2026-06-18,4,Falha elétrica,28,Nao Planejada
+1534,2026-06-18,5,Falha sensor,83,Planejada
+1535,2026-06-18,6,Limpeza,21,Nao Planejada
+1536,2026-06-18,7,Falha elétrica,48,Planejada
+1537,2026-06-18,8,Falta material,64,Planejada
+1538,2026-06-18,9,Troca ferramenta,41,Nao Planejada
+1539,2026-06-18,10,Falha elétrica,43,Planejada
+1540,2026-06-19,1,Limpeza,41,Nao Planejada
+1541,2026-06-19,2,Setup,10,Planejada
+1542,2026-06-19,3,Setup,63,Planejada
+1543,2026-06-19,3,Falta material,88,Planejada
+1544,2026-06-19,6,Falha sensor,67,Nao Planejada
+1545,2026-06-19,9,Falta material,67,Planejada
+1546,2026-06-19,10,Falha elétrica,60,Nao Planejada
+1547,2026-06-20,2,Falha elétrica,23,Nao Planejada
+1548,2026-06-20,4,Limpeza,45,Nao Planejada
+1549,2026-06-20,7,Falha elétrica,31,Planejada
+1550,2026-06-20,9,Troca ferramenta,25,Nao Planejada
+1551,2026-06-20,10,Falta material,10,Planejada
+1552,2026-06-20,10,Falha elétrica,71,Nao Planejada
+1553,2026-06-21,3,Falha elétrica,37,Planejada
+1554,2026-06-21,4,Falha operador,87,Nao Planejada
+1555,2026-06-21,4,Setup,28,Planejada
+1556,2026-06-21,7,Limpeza,25,Nao Planejada
+1557,2026-06-21,7,Limpeza,32,Planejada
+1558,2026-06-22,2,Falha operador,66,Planejada
+1559,2026-06-22,3,Falta material,86,Planejada
+1560,2026-06-22,8,Manutenção preventiva,31,Nao Planejada
+1561,2026-06-22,8,Falta material,25,Nao Planejada
+1562,2026-06-22,9,Falta material,58,Planejada
+1563,2026-06-22,9,Manutenção preventiva,36,Planejada
+1564,2026-06-23,3,Falta material,78,Nao Planejada
+1565,2026-06-23,4,Falha elétrica,80,Planejada
+1566,2026-06-23,5,Manutenção preventiva,29,Nao Planejada
+1567,2026-06-23,9,Troca ferramenta,23,Nao Planejada
+1568,2026-06-23,10,Limpeza,87,Nao Planejada
+1569,2026-06-24,1,Falha elétrica,80,Planejada
+1570,2026-06-24,2,Manutenção preventiva,15,Nao Planejada
+1571,2026-06-24,3,Troca ferramenta,11,Nao Planejada
+1572,2026-06-24,4,Falta material,19,Planejada
+1573,2026-06-24,5,Limpeza,21,Nao Planejada
+1574,2026-06-24,7,Falha operador,12,Nao Planejada
+1575,2026-06-24,8,Setup,73,Planejada
+1576,2026-06-24,9,Falta material,53,Planejada
+1577,2026-06-24,9,Falha elétrica,43,Planejada
+1578,2026-06-25,4,Falta material,85,Planejada
+1579,2026-06-25,8,Setup,15,Nao Planejada
+1580,2026-06-25,8,Troca ferramenta,58,Planejada
+1581,2026-06-25,9,Setup,13,Planejada
+1582,2026-06-26,1,Limpeza,29,Nao Planejada
+1583,2026-06-26,2,Troca ferramenta,20,Planejada
+1584,2026-06-26,2,Falha operador,15,Nao Planejada
+1585,2026-06-26,4,Falha elétrica,46,Nao Planejada
+1586,2026-06-26,6,Falha sensor,64,Nao Planejada
+1587,2026-06-26,6,Falta material,25,Planejada
+1588,2026-06-26,7,Setup,60,Planejada
+1589,2026-06-26,8,Setup,16,Nao Planejada
+1590,2026-06-26,9,Setup,58,Planejada
+1591,2026-06-26,9,Falha operador,71,Nao Planejada
+1592,2026-06-27,1,Falta material,23,Planejada
+1593,2026-06-27,2,Limpeza,23,Nao Planejada
+1594,2026-06-27,4,Falha operador,45,Planejada
+1595,2026-06-27,6,Troca ferramenta,76,Planejada
+1596,2026-06-27,7,Falha operador,65,Nao Planejada
+1597,2026-06-27,8,Setup,39,Nao Planejada
+1598,2026-06-27,9,Manutenção preventiva,35,Nao Planejada
+1599,2026-06-27,9,Falta material,57,Planejada
+1600,2026-06-28,2,Falha elétrica,49,Nao Planejada
+1601,2026-06-28,2,Falta material,67,Nao Planejada
+1602,2026-06-28,5,Troca ferramenta,61,Planejada
+1603,2026-06-28,6,Setup,57,Nao Planejada
+1604,2026-06-28,6,Manutenção preventiva,32,Planejada
+1605,2026-06-28,7,Falha elétrica,65,Planejada
+1606,2026-06-28,10,Manutenção preventiva,24,Nao Planejada
+1607,2026-06-28,10,Troca ferramenta,74,Planejada
+1608,2026-06-29,2,Manutenção preventiva,84,Nao Planejada
+1609,2026-06-29,3,Troca ferramenta,25,Nao Planejada
+1610,2026-06-29,3,Limpeza,66,Nao Planejada
+1611,2026-06-29,4,Troca ferramenta,50,Nao Planejada
+1612,2026-06-29,4,Falha sensor,70,Planejada
+1613,2026-06-29,4,Falha elétrica,17,Nao Planejada
+1614,2026-06-29,6,Falha operador,49,Planejada
+1615,2026-06-29,6,Troca ferramenta,37,Nao Planejada
+1616,2026-06-29,7,Manutenção preventiva,59,Nao Planejada
+1617,2026-06-29,9,Falha operador,26,Nao Planejada
+1618,2026-06-29,9,Falta material,17,Nao Planejada

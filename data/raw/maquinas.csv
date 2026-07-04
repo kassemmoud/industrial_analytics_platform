@@ -1,0 +1,11 @@
+id_maquina,nome_maquina,setor,tipo_maquina,capacidade_hora,data_instalacao,status_maquina
+1,Torno CNC 01,Usinagem,Torno CNC,120,2020-03-15,Ativa
+2,Torno CNC 02,Usinagem,Torno CNC,110,2021-07-22,Ativa
+3,Fresadora 01,Usinagem,Fresadora,95,2019-11-10,Ativa
+4,Prensa 01,Estamparia,Prensa Hidráulica,150,2018-05-30,Ativa
+5,Prensa 02,Estamparia,Prensa Mecânica,140,2022-01-18,Ativa
+6,Injetora 01,Injeção,Injetora Plástica,180,2020-09-05,Ativa
+7,Injetora 02,Injeção,Injetora Plástica,170,2021-12-12,Ativa
+8,Montagem 01,Montagem,Linha de Montagem,200,2019-04-08,Ativa
+9,Montagem 02,Montagem,Linha de Montagem,190,2020-06-25,Ativa
+10,Robô Solda 01,Solda,Robô de Solda,160,2023-02-14,Ativa

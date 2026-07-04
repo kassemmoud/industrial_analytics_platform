@@ -1,0 +1,4 @@
+id_turno,nome_turno,hora_inicio,hora_fim
+1,Turno A,06:00,14:00
+2,Turno B,14:00,22:00
+3,Turno C,22:00,06:00

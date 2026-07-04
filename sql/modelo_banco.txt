@@ -1,0 +1,84 @@
+BANCO DE DADOS — INDUSTRIAL ANALYTICS PLATFORM
+
+1. Tabela: maquinas
+
+Colunas:
+- id_maquina
+- nome_maquina
+- setor
+- tipo_maquina
+- capacidade_hora
+- data_instalacao
+- status_maquina
+
+Objetivo:
+Guardar o cadastro das máquinas da fábrica.
+
+
+2. Tabela: operadores
+
+Colunas:
+- id_operador
+- nome_operador
+- turno
+- nivel_experiencia
+- data_admissao
+
+Objetivo:
+Guardar o cadastro dos operadores.
+
+
+3. Tabela: turnos
+
+Colunas:
+- id_turno
+- nome_turno
+- hora_inicio
+- hora_fim
+
+Objetivo:
+Guardar os turnos de produção.
+
+
+4. Tabela: producao
+
+Colunas:
+- id_producao
+- data
+- id_maquina
+- id_operador
+- id_turno
+- quantidade_produzida
+- quantidade_planejada
+- tempo_operacao_min
+
+Objetivo:
+Registrar a produção diária por máquina, operador e turno.
+
+
+5. Tabela: defeitos
+
+Colunas:
+- id_defeito
+- data
+- id_producao
+- tipo_defeito
+- quantidade_defeitos
+- severidade
+
+Objetivo:
+Registrar os defeitos encontrados na produção.
+
+
+6. Tabela: downtime
+
+Colunas:
+- id_downtime
+- data
+- id_maquina
+- motivo_parada
+- tempo_parada_min
+- tipo_parada
+
+Objetivo:
+Registrar paradas das máquinas.
